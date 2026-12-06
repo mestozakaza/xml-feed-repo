@@ -1,0 +1,1382 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<realty-feed xmlns="http://webmaster.yandex.ru/schemas/feed/realty/2010-06">
+  <generation-date>2026-12-06T15:08:36+03:00</generation-date>
+  <offer internal-id="1">
+    <url>http://127.0.0.1:5000/object/1</url>
+    <type>продажа</type>
+    <property-type>жилая</property-type>
+    <category>квартира</category>
+    <creation-date>2026-12-06T15:08:36+03:00</creation-date>
+    <location>
+      <country>Россия</country>
+      <region>Московская область</region>
+      <locality-name>Балашиха</locality-name>
+      <address>ул. Трубецкая, стр. 8</address>
+      <latitude>55.833230</latitude>
+      <longitude>37.953190</longitude>
+    </location>
+    <sales-agent>
+      <phone>+79956281401</phone>
+      <category>agent</category>
+      <organization>Агент</organization>
+    </sales-agent>
+    <price>
+      <value>5552358</value>
+      <currency>RUB</currency>
+    </price>
+    <deal-status>вторичная продажа</deal-status>
+    <area>
+      <value>23.7</value>
+      <unit>кв. м</unit>
+    </area>
+    <studio>true</studio>
+    <floor>2</floor>
+    <floors-total>25</floors-total>
+    <building-type>монолит</building-type>
+    <ceiling-height>2.6</ceiling-height>
+    <description>Продаётся студия №6, площадью 23,72 м², на 2 этаже в ЖК «Гранель Пехра» корпус 8. Стоимость - от 5 552 358 руб. Квартира без отделки, планировка односторонняя, окна во двор.
+
+Квартиры в жилом комплексе «Гранель Пехра» в северной части Балашихи от застройщика.
+
+«Гранель Пехра» - современный жилой комплекс, расположенный всего в 8 км от МКАД по Щёлковскому шоссе. Проект сочетает преимущества развитой городской среды и природного окружения: рядом находятся лесные массивы, водоёмы и прогулочные зоны. На территории уже работают детские сады, школа искусств, поликлиника и объекты повседневной инфраструктуры.
+
+Комплекс объединяет 12 монолитных домов переменной этажности и формирует полноценную среду для комфортной жизни. Архитектурная концепция сочетает современные урбанистические решения, выразительные фасады и продуманную организацию пространства. Дома расположены таким образом, чтобы во дворах было больше естественного света, а жители могли наслаждаться уютной и приватной атмосферой.
+
+Транспортная доступность позволяет быстро добраться как до Москвы, так и до ключевых объектов Балашихи. До станции метро «Щёлковская» можно доехать примерно за 25 минут на автомобиле, до железнодорожной станции Балашиха - за 11 минут. Близость Щёлковского шоссе обеспечивает удобный выезд в сторону столицы и других районов Подмосковья.
+
+На территории комплекса предусмотрена развитая инфраструктура для комфортной жизни всей семьи. Проект включает школу на 1500 учащихся, четыре детских сада и три поликлиники. На первых этажах домов располагаются магазины, кафе, салоны красоты, пункты выдачи заказов и другие сервисы, необходимые каждый день.
+
+Особое внимание уделено благоустройству территории. Просторные дворы объединяют детские игровые площадки, спортивные зоны и места для отдыха. Озеленение, прогулочные маршруты и продуманное зонирование создают комфортную среду для прогулок, активного образа жизни и спокойного отдыха рядом с домом.
+
+Для жителей предусмотрены стильные лобби с современным дизайном и зонами ожидания с мягкой мебелью. Входные группы адаптированы для маломобильных жителей и семей с детьми, а современные лифты обеспечивают дополнительный комфорт в повседневной жизни.
+
+В комплексе представлен широкий выбор квартир - от компактных студий до просторных трёхкомнатных вариантов. Многие планировки предусматривают возможность гибкой организации пространства, позволяя адаптировать квартиру под индивидуальные потребности семьи. Также доступны квартиры с балконами и лоджиями.
+
+Особенности комплекса:
+• Природное окружение с лесами и водоёмами рядом
+• Школа на 1500 мест, четыре детских сада и три поликлиники
+• Благоустроенные дворы с игровыми и спортивными зонами
+• Разнообразные планировки квартир
+
+Расположение комплекса:
+• 8 км от МКАД по Щёлковскому шоссе
+• 25 минут на автомобиле до метро «Щёлковская»
+• 11 минут на автомобиле до станции «Балашиха»</description>
+    <image>https://mestozakaza.github.io/xml-feed-repo/ya-realty-feed/1/photos/1/207fd25e9a1352f3.jpg</image>
+    <image>https://mestozakaza.github.io/xml-feed-repo/ya-realty-feed/1/photos/1/f6b9d0427817915e.jpg</image>
+    <image>https://mestozakaza.github.io/xml-feed-repo/ya-realty-feed/1/photos/1/746cd63ece2eac48.jpg</image>
+    <image>https://mestozakaza.github.io/xml-feed-repo/ya-realty-feed/1/photos/1/9d6daa4eb93c2a32.jpg</image>
+    <image>https://mestozakaza.github.io/xml-feed-repo/ya-realty-feed/1/photos/1/5f15ac06fcee9141.jpg</image>
+    <image>https://mestozakaza.github.io/xml-feed-repo/ya-realty-feed/1/photos/1/a86f35c7c9884181.jpg</image>
+    <image>https://mestozakaza.github.io/xml-feed-repo/ya-realty-feed/1/photos/1/2c852c8912ff4844.jpg</image>
+    <image>https://mestozakaza.github.io/xml-feed-repo/ya-realty-feed/1/photos/1/4c94c5186ee4ee69.jpg</image>
+    <image>https://mestozakaza.github.io/xml-feed-repo/ya-realty-feed/1/photos/1/499ec3fc8c6b99ba.jpg</image>
+    <image>https://mestozakaza.github.io/xml-feed-repo/ya-realty-feed/1/photos/1/5e12f2f2f4e24d5c.jpg</image>
+    <image>https://mestozakaza.github.io/xml-feed-repo/ya-realty-feed/1/photos/1/d6e5d6a6146d88c0.jpg</image>
+    <image>https://mestozakaza.github.io/xml-feed-repo/ya-realty-feed/1/photos/1/c0b2514205fc2362.jpg</image>
+    <image>https://mestozakaza.github.io/xml-feed-repo/ya-realty-feed/1/photos/1/06acb7024b0e481a.jpg</image>
+    <image>https://mestozakaza.github.io/xml-feed-repo/ya-realty-feed/1/photos/1/732b867d0f8288f3.jpg</image>
+    <image>https://mestozakaza.github.io/xml-feed-repo/ya-realty-feed/1/photos/1/efab8cd8a403fd5c.jpg</image>
+    <image>https://mestozakaza.github.io/xml-feed-repo/ya-realty-feed/1/photos/1/b079b020a56b7f5d.jpg</image>
+    <image>https://mestozakaza.github.io/xml-feed-repo/ya-realty-feed/1/photos/1/459f2f34a2eb7591.jpg</image>
+    <image>https://mestozakaza.github.io/xml-feed-repo/ya-realty-feed/1/photos/1/9d5ef0fc618dc197.jpg</image>
+  </offer>
+  <offer internal-id="2">
+    <url>http://127.0.0.1:5000/object/2</url>
+    <type>продажа</type>
+    <property-type>жилая</property-type>
+    <category>квартира</category>
+    <creation-date>2026-12-06T15:08:36+03:00</creation-date>
+    <location>
+      <country>Россия</country>
+      <region>Московская область</region>
+      <locality-name>Балашиха</locality-name>
+      <address>ул. Трубецкая, стр. 8</address>
+      <latitude>55.833230</latitude>
+      <longitude>37.953190</longitude>
+    </location>
+    <sales-agent>
+      <phone>+79956281401</phone>
+      <category>agent</category>
+      <organization>Агент</organization>
+    </sales-agent>
+    <price>
+      <value>6800051</value>
+      <currency>RUB</currency>
+    </price>
+    <deal-status>вторичная продажа</deal-status>
+    <area>
+      <value>34.5</value>
+      <unit>кв. м</unit>
+    </area>
+    <rooms>1</rooms>
+    <floor>9</floor>
+    <floors-total>25</floors-total>
+    <building-type>монолит</building-type>
+    <ceiling-height>2.6</ceiling-height>
+    <description>Продаётся 1-комнатная квартира №1156, площадью 34,49 м², на 9 этаже в ЖК «Гранель Пехра» корпус 8. Стоимость - от 6 800 051 руб. Квартира без отделки, планировка односторонняя, окна на улицу.
+
+Квартиры в жилом комплексе «Гранель Пехра» в северной части Балашихи от застройщика.
+
+«Гранель Пехра» - современный жилой комплекс, расположенный всего в 8 км от МКАД по Щёлковскому шоссе. Проект сочетает преимущества развитой городской среды и природного окружения: рядом находятся лесные массивы, водоёмы и прогулочные зоны. На территории уже работают детские сады, школа искусств, поликлиника и объекты повседневной инфраструктуры.
+
+Комплекс объединяет 12 монолитных домов переменной этажности и формирует полноценную среду для комфортной жизни. Архитектурная концепция сочетает современные урбанистические решения, выразительные фасады и продуманную организацию пространства. Дома расположены таким образом, чтобы во дворах было больше естественного света, а жители могли наслаждаться уютной и приватной атмосферой.
+
+Транспортная доступность позволяет быстро добраться как до Москвы, так и до ключевых объектов Балашихи. До станции метро «Щёлковская» можно доехать примерно за 25 минут на автомобиле, до железнодорожной станции Балашиха - за 11 минут. Близость Щёлковского шоссе обеспечивает удобный выезд в сторону столицы и других районов Подмосковья.
+
+На территории комплекса предусмотрена развитая инфраструктура для комфортной жизни всей семьи. Проект включает школу на 1500 учащихся, четыре детских сада и три поликлиники. На первых этажах домов располагаются магазины, кафе, салоны красоты, пункты выдачи заказов и другие сервисы, необходимые каждый день.
+
+Особое внимание уделено благоустройству территории. Просторные дворы объединяют детские игровые площадки, спортивные зоны и места для отдыха. Озеленение, прогулочные маршруты и продуманное зонирование создают комфортную среду для прогулок, активного образа жизни и спокойного отдыха рядом с домом.
+
+Для жителей предусмотрены стильные лобби с современным дизайном и зонами ожидания с мягкой мебелью. Входные группы адаптированы для маломобильных жителей и семей с детьми, а современные лифты обеспечивают дополнительный комфорт в повседневной жизни.
+
+В комплексе представлен широкий выбор квартир - от компактных студий до просторных трёхкомнатных вариантов. Многие планировки предусматривают возможность гибкой организации пространства, позволяя адаптировать квартиру под индивидуальные потребности семьи. Также доступны квартиры с балконами и лоджиями.
+
+Особенности комплекса:
+• Природное окружение с лесами и водоёмами рядом
+• Школа на 1500 мест, четыре детских сада и три поликлиники
+• Благоустроенные дворы с игровыми и спортивными зонами
+• Разнообразные планировки квартир
+
+Расположение комплекса:
+• 8 км от МКАД по Щёлковскому шоссе
+• 25 минут на автомобиле до метро «Щёлковская»
+• 11 минут на автомобиле до станции «Балашиха»</description>
+    <image>https://mestozakaza.github.io/xml-feed-repo/ya-realty-feed/1/photos/2/9c27c6ceee64d62e.jpg</image>
+    <image>https://mestozakaza.github.io/xml-feed-repo/ya-realty-feed/1/photos/2/f6b9d0427817915e.jpg</image>
+    <image>https://mestozakaza.github.io/xml-feed-repo/ya-realty-feed/1/photos/2/746cd63ece2eac48.jpg</image>
+    <image>https://mestozakaza.github.io/xml-feed-repo/ya-realty-feed/1/photos/2/8fd53799fb95f3b0.jpg</image>
+    <image>https://mestozakaza.github.io/xml-feed-repo/ya-realty-feed/1/photos/2/5f15ac06fcee9141.jpg</image>
+    <image>https://mestozakaza.github.io/xml-feed-repo/ya-realty-feed/1/photos/2/a86f35c7c9884181.jpg</image>
+    <image>https://mestozakaza.github.io/xml-feed-repo/ya-realty-feed/1/photos/2/e824a96a59f85ba8.jpg</image>
+    <image>https://mestozakaza.github.io/xml-feed-repo/ya-realty-feed/1/photos/2/6219f8bda6b720d9.jpg</image>
+    <image>https://mestozakaza.github.io/xml-feed-repo/ya-realty-feed/1/photos/2/bd04ed20375db71e.jpg</image>
+    <image>https://mestozakaza.github.io/xml-feed-repo/ya-realty-feed/1/photos/2/f891e96a95de82bc.jpg</image>
+    <image>https://mestozakaza.github.io/xml-feed-repo/ya-realty-feed/1/photos/2/d6e5d6a6146d88c0.jpg</image>
+    <image>https://mestozakaza.github.io/xml-feed-repo/ya-realty-feed/1/photos/2/3516462c5eaf10d8.jpg</image>
+    <image>https://mestozakaza.github.io/xml-feed-repo/ya-realty-feed/1/photos/2/06b63fd644cc8e35.jpg</image>
+    <image>https://mestozakaza.github.io/xml-feed-repo/ya-realty-feed/1/photos/2/732b867d0f8288f3.jpg</image>
+    <image>https://mestozakaza.github.io/xml-feed-repo/ya-realty-feed/1/photos/2/ebf954d8f2c7b2c0.jpg</image>
+    <image>https://mestozakaza.github.io/xml-feed-repo/ya-realty-feed/1/photos/2/2c8b0940f46fd597.jpg</image>
+    <image>https://mestozakaza.github.io/xml-feed-repo/ya-realty-feed/1/photos/2/442a8061cbd9c13d.jpg</image>
+    <image>https://mestozakaza.github.io/xml-feed-repo/ya-realty-feed/1/photos/2/8a18ea1e34a9071f.jpg</image>
+  </offer>
+  <offer internal-id="3">
+    <url>http://127.0.0.1:5000/object/3</url>
+    <type>продажа</type>
+    <property-type>жилая</property-type>
+    <category>квартира</category>
+    <creation-date>2026-12-06T15:08:36+03:00</creation-date>
+    <location>
+      <country>Россия</country>
+      <region>Московская область</region>
+      <locality-name>Балашиха</locality-name>
+      <address>ул. Трубецкая, стр. 8</address>
+      <latitude>55.833230</latitude>
+      <longitude>37.953190</longitude>
+    </location>
+    <sales-agent>
+      <phone>+79956281401</phone>
+      <category>agent</category>
+      <organization>Агент</organization>
+    </sales-agent>
+    <price>
+      <value>6798079</value>
+      <currency>RUB</currency>
+    </price>
+    <deal-status>вторичная продажа</deal-status>
+    <area>
+      <value>34.5</value>
+      <unit>кв. м</unit>
+    </area>
+    <rooms>1</rooms>
+    <floor>3</floor>
+    <floors-total>25</floors-total>
+    <building-type>монолит</building-type>
+    <ceiling-height>2.6</ceiling-height>
+    <description>Продаётся 1-комнатная квартира №1101, площадью 34,48 м², на 3 этаже в ЖК «Гранель Пехра» корпус 8. Стоимость - от 6 798 079 руб. Квартира без отделки, планировка односторонняя, окна на улицу.
+
+Квартиры в жилом комплексе «Гранель Пехра» в северной части Балашихи от застройщика.
+
+«Гранель Пехра» - современный жилой комплекс, расположенный всего в 8 км от МКАД по Щёлковскому шоссе. Проект сочетает преимущества развитой городской среды и природного окружения: рядом находятся лесные массивы, водоёмы и прогулочные зоны. На территории уже работают детские сады, школа искусств, поликлиника и объекты повседневной инфраструктуры.
+
+Комплекс объединяет 12 монолитных домов переменной этажности и формирует полноценную среду для комфортной жизни. Архитектурная концепция сочетает современные урбанистические решения, выразительные фасады и продуманную организацию пространства. Дома расположены таким образом, чтобы во дворах было больше естественного света, а жители могли наслаждаться уютной и приватной атмосферой.
+
+Транспортная доступность позволяет быстро добраться как до Москвы, так и до ключевых объектов Балашихи. До станции метро «Щёлковская» можно доехать примерно за 25 минут на автомобиле, до железнодорожной станции Балашиха - за 11 минут. Близость Щёлковского шоссе обеспечивает удобный выезд в сторону столицы и других районов Подмосковья.
+
+На территории комплекса предусмотрена развитая инфраструктура для комфортной жизни всей семьи. Проект включает школу на 1500 учащихся, четыре детских сада и три поликлиники. На первых этажах домов располагаются магазины, кафе, салоны красоты, пункты выдачи заказов и другие сервисы, необходимые каждый день.
+
+Особое внимание уделено благоустройству территории. Просторные дворы объединяют детские игровые площадки, спортивные зоны и места для отдыха. Озеленение, прогулочные маршруты и продуманное зонирование создают комфортную среду для прогулок, активного образа жизни и спокойного отдыха рядом с домом.
+
+Для жителей предусмотрены стильные лобби с современным дизайном и зонами ожидания с мягкой мебелью. Входные группы адаптированы для маломобильных жителей и семей с детьми, а современные лифты обеспечивают дополнительный комфорт в повседневной жизни.
+
+В комплексе представлен широкий выбор квартир - от компактных студий до просторных трёхкомнатных вариантов. Многие планировки предусматривают возможность гибкой организации пространства, позволяя адаптировать квартиру под индивидуальные потребности семьи. Также доступны квартиры с балконами и лоджиями.
+
+Особенности комплекса:
+• Природное окружение с лесами и водоёмами рядом
+• Школа на 1500 мест, четыре детских сада и три поликлиники
+• Благоустроенные дворы с игровыми и спортивными зонами
+• Разнообразные планировки квартир
+
+Расположение комплекса:
+• 8 км от МКАД по Щёлковскому шоссе
+• 25 минут на автомобиле до метро «Щёлковская»
+• 11 минут на автомобиле до станции «Балашиха»</description>
+    <image>https://mestozakaza.github.io/xml-feed-repo/ya-realty-feed/1/photos/3/9c27c6ceee64d62e.jpg</image>
+    <image>https://mestozakaza.github.io/xml-feed-repo/ya-realty-feed/1/photos/3/f6b9d0427817915e.jpg</image>
+    <image>https://mestozakaza.github.io/xml-feed-repo/ya-realty-feed/1/photos/3/b04169b374f92671.jpg</image>
+    <image>https://mestozakaza.github.io/xml-feed-repo/ya-realty-feed/1/photos/3/8fd53799fb95f3b0.jpg</image>
+    <image>https://mestozakaza.github.io/xml-feed-repo/ya-realty-feed/1/photos/3/b4ee7fd3eac89334.jpg</image>
+    <image>https://mestozakaza.github.io/xml-feed-repo/ya-realty-feed/1/photos/3/a86f35c7c9884181.jpg</image>
+    <image>https://mestozakaza.github.io/xml-feed-repo/ya-realty-feed/1/photos/3/2c852c8912ff4844.jpg</image>
+    <image>https://mestozakaza.github.io/xml-feed-repo/ya-realty-feed/1/photos/3/4c94c5186ee4ee69.jpg</image>
+    <image>https://mestozakaza.github.io/xml-feed-repo/ya-realty-feed/1/photos/3/68d88b35fa895375.jpg</image>
+    <image>https://mestozakaza.github.io/xml-feed-repo/ya-realty-feed/1/photos/3/5e12f2f2f4e24d5c.jpg</image>
+    <image>https://mestozakaza.github.io/xml-feed-repo/ya-realty-feed/1/photos/3/9ee0926de8e76501.jpg</image>
+    <image>https://mestozakaza.github.io/xml-feed-repo/ya-realty-feed/1/photos/3/bef5c8b80e172fb2.jpg</image>
+    <image>https://mestozakaza.github.io/xml-feed-repo/ya-realty-feed/1/photos/3/06b63fd644cc8e35.jpg</image>
+    <image>https://mestozakaza.github.io/xml-feed-repo/ya-realty-feed/1/photos/3/732b867d0f8288f3.jpg</image>
+    <image>https://mestozakaza.github.io/xml-feed-repo/ya-realty-feed/1/photos/3/2742df21d0ac0e6a.jpg</image>
+    <image>https://mestozakaza.github.io/xml-feed-repo/ya-realty-feed/1/photos/3/0661fdb4f5ab57f1.jpg</image>
+    <image>https://mestozakaza.github.io/xml-feed-repo/ya-realty-feed/1/photos/3/7214efca29f923c2.jpg</image>
+    <image>https://mestozakaza.github.io/xml-feed-repo/ya-realty-feed/1/photos/3/9d5ef0fc618dc197.jpg</image>
+  </offer>
+  <offer internal-id="4">
+    <url>http://127.0.0.1:5000/object/4</url>
+    <type>продажа</type>
+    <property-type>жилая</property-type>
+    <category>квартира</category>
+    <creation-date>2026-12-06T15:08:36+03:00</creation-date>
+    <location>
+      <country>Россия</country>
+      <region>Московская область</region>
+      <locality-name>Балашиха</locality-name>
+      <address>ул. Трубецкая, стр. 8</address>
+      <latitude>55.833230</latitude>
+      <longitude>37.953190</longitude>
+    </location>
+    <sales-agent>
+      <phone>+79956281401</phone>
+      <category>agent</category>
+      <organization>Агент</organization>
+    </sales-agent>
+    <price>
+      <value>7085467</value>
+      <currency>RUB</currency>
+    </price>
+    <deal-status>вторичная продажа</deal-status>
+    <area>
+      <value>36.7</value>
+      <unit>кв. м</unit>
+    </area>
+    <rooms>1</rooms>
+    <floor>2</floor>
+    <floors-total>25</floors-total>
+    <building-type>монолит</building-type>
+    <ceiling-height>2.6</ceiling-height>
+    <description>Продаётся 1-комнатная квартира №1, площадью 36,66 м², на 2 этаже в ЖК «Гранель Пехра» корпус 8. Стоимость - от 7 085 467 руб. Квартира без отделки, планировка односторонняя, окна на улицу.
+
+Квартиры в жилом комплексе «Гранель Пехра» в северной части Балашихи от застройщика.
+
+«Гранель Пехра» - современный жилой комплекс, расположенный всего в 8 км от МКАД по Щёлковскому шоссе. Проект сочетает преимущества развитой городской среды и природного окружения: рядом находятся лесные массивы, водоёмы и прогулочные зоны. На территории уже работают детские сады, школа искусств, поликлиника и объекты повседневной инфраструктуры.
+
+Комплекс объединяет 12 монолитных домов переменной этажности и формирует полноценную среду для комфортной жизни. Архитектурная концепция сочетает современные урбанистические решения, выразительные фасады и продуманную организацию пространства. Дома расположены таким образом, чтобы во дворах было больше естественного света, а жители могли наслаждаться уютной и приватной атмосферой.
+
+Транспортная доступность позволяет быстро добраться как до Москвы, так и до ключевых объектов Балашихи. До станции метро «Щёлковская» можно доехать примерно за 25 минут на автомобиле, до железнодорожной станции Балашиха - за 11 минут. Близость Щёлковского шоссе обеспечивает удобный выезд в сторону столицы и других районов Подмосковья.
+
+На территории комплекса предусмотрена развитая инфраструктура для комфортной жизни всей семьи. Проект включает школу на 1500 учащихся, четыре детских сада и три поликлиники. На первых этажах домов располагаются магазины, кафе, салоны красоты, пункты выдачи заказов и другие сервисы, необходимые каждый день.
+
+Особое внимание уделено благоустройству территории. Просторные дворы объединяют детские игровые площадки, спортивные зоны и места для отдыха. Озеленение, прогулочные маршруты и продуманное зонирование создают комфортную среду для прогулок, активного образа жизни и спокойного отдыха рядом с домом.
+
+Для жителей предусмотрены стильные лобби с современным дизайном и зонами ожидания с мягкой мебелью. Входные группы адаптированы для маломобильных жителей и семей с детьми, а современные лифты обеспечивают дополнительный комфорт в повседневной жизни.
+
+В комплексе представлен широкий выбор квартир - от компактных студий до просторных трёхкомнатных вариантов. Многие планировки предусматривают возможность гибкой организации пространства, позволяя адаптировать квартиру под индивидуальные потребности семьи. Также доступны квартиры с балконами и лоджиями.
+
+Особенности комплекса:
+• Природное окружение с лесами и водоёмами рядом
+• Школа на 1500 мест, четыре детских сада и три поликлиники
+• Благоустроенные дворы с игровыми и спортивными зонами
+• Разнообразные планировки квартир
+
+Расположение комплекса:
+• 8 км от МКАД по Щёлковскому шоссе
+• 25 минут на автомобиле до метро «Щёлковская»
+• 11 минут на автомобиле до станции «Балашиха»</description>
+    <image>https://mestozakaza.github.io/xml-feed-repo/ya-realty-feed/1/photos/4/9c27c6ceee64d62e.jpg</image>
+    <image>https://mestozakaza.github.io/xml-feed-repo/ya-realty-feed/1/photos/4/f6b9d0427817915e.jpg</image>
+    <image>https://mestozakaza.github.io/xml-feed-repo/ya-realty-feed/1/photos/4/b04169b374f92671.jpg</image>
+    <image>https://mestozakaza.github.io/xml-feed-repo/ya-realty-feed/1/photos/4/8fd53799fb95f3b0.jpg</image>
+    <image>https://mestozakaza.github.io/xml-feed-repo/ya-realty-feed/1/photos/4/5f15ac06fcee9141.jpg</image>
+    <image>https://mestozakaza.github.io/xml-feed-repo/ya-realty-feed/1/photos/4/a86f35c7c9884181.jpg</image>
+    <image>https://mestozakaza.github.io/xml-feed-repo/ya-realty-feed/1/photos/4/e824a96a59f85ba8.jpg</image>
+    <image>https://mestozakaza.github.io/xml-feed-repo/ya-realty-feed/1/photos/4/4c94c5186ee4ee69.jpg</image>
+    <image>https://mestozakaza.github.io/xml-feed-repo/ya-realty-feed/1/photos/4/68d88b35fa895375.jpg</image>
+    <image>https://mestozakaza.github.io/xml-feed-repo/ya-realty-feed/1/photos/4/5e12f2f2f4e24d5c.jpg</image>
+    <image>https://mestozakaza.github.io/xml-feed-repo/ya-realty-feed/1/photos/4/9c6997a609f2d462.jpg</image>
+    <image>https://mestozakaza.github.io/xml-feed-repo/ya-realty-feed/1/photos/4/bef5c8b80e172fb2.jpg</image>
+    <image>https://mestozakaza.github.io/xml-feed-repo/ya-realty-feed/1/photos/4/06b63fd644cc8e35.jpg</image>
+    <image>https://mestozakaza.github.io/xml-feed-repo/ya-realty-feed/1/photos/4/732b867d0f8288f3.jpg</image>
+    <image>https://mestozakaza.github.io/xml-feed-repo/ya-realty-feed/1/photos/4/c70d2fe1951ce6d7.jpg</image>
+    <image>https://mestozakaza.github.io/xml-feed-repo/ya-realty-feed/1/photos/4/e1a01731ca4b7216.jpg</image>
+    <image>https://mestozakaza.github.io/xml-feed-repo/ya-realty-feed/1/photos/4/af1ef3329f4d1bf6.jpg</image>
+    <image>https://mestozakaza.github.io/xml-feed-repo/ya-realty-feed/1/photos/4/9d5ef0fc618dc197.jpg</image>
+  </offer>
+  <offer internal-id="5">
+    <url>http://127.0.0.1:5000/object/5</url>
+    <type>продажа</type>
+    <property-type>жилая</property-type>
+    <category>квартира</category>
+    <creation-date>2026-12-06T15:08:36+03:00</creation-date>
+    <location>
+      <country>Россия</country>
+      <region>Московская область</region>
+      <locality-name>Балашиха</locality-name>
+      <address>ул. Трубецкая, стр. 8</address>
+      <latitude>55.833230</latitude>
+      <longitude>37.953190</longitude>
+    </location>
+    <sales-agent>
+      <phone>+79956281401</phone>
+      <category>agent</category>
+      <organization>Агент</organization>
+    </sales-agent>
+    <price>
+      <value>7693147</value>
+      <currency>RUB</currency>
+    </price>
+    <deal-status>вторичная продажа</deal-status>
+    <area>
+      <value>40.8</value>
+      <unit>кв. м</unit>
+    </area>
+    <rooms>2</rooms>
+    <floor>2</floor>
+    <floors-total>25</floors-total>
+    <building-type>монолит</building-type>
+    <ceiling-height>2.6</ceiling-height>
+    <description>Продаётся 2-комнатная квартира №1095, площадью 40,83 м², на 2 этаже в ЖК «Гранель Пехра» корпус 8. Стоимость - от 7 693 147 руб. Квартира без отделки, планировка односторонняя, окна во двор.
+
+Квартиры в жилом комплексе «Гранель Пехра» в северной части Балашихи от застройщика.
+
+«Гранель Пехра» - современный жилой комплекс, расположенный всего в 8 км от МКАД по Щёлковскому шоссе. Проект сочетает преимущества развитой городской среды и природного окружения: рядом находятся лесные массивы, водоёмы и прогулочные зоны. На территории уже работают детские сады, школа искусств, поликлиника и объекты повседневной инфраструктуры.
+
+Комплекс объединяет 12 монолитных домов переменной этажности и формирует полноценную среду для комфортной жизни. Архитектурная концепция сочетает современные урбанистические решения, выразительные фасады и продуманную организацию пространства. Дома расположены таким образом, чтобы во дворах было больше естественного света, а жители могли наслаждаться уютной и приватной атмосферой.
+
+Транспортная доступность позволяет быстро добраться как до Москвы, так и до ключевых объектов Балашихи. До станции метро «Щёлковская» можно доехать примерно за 25 минут на автомобиле, до железнодорожной станции Балашиха - за 11 минут. Близость Щёлковского шоссе обеспечивает удобный выезд в сторону столицы и других районов Подмосковья.
+
+На территории комплекса предусмотрена развитая инфраструктура для комфортной жизни всей семьи. Проект включает школу на 1500 учащихся, четыре детских сада и три поликлиники. На первых этажах домов располагаются магазины, кафе, салоны красоты, пункты выдачи заказов и другие сервисы, необходимые каждый день.
+
+Особое внимание уделено благоустройству территории. Просторные дворы объединяют детские игровые площадки, спортивные зоны и места для отдыха. Озеленение, прогулочные маршруты и продуманное зонирование создают комфортную среду для прогулок, активного образа жизни и спокойного отдыха рядом с домом.
+
+Для жителей предусмотрены стильные лобби с современным дизайном и зонами ожидания с мягкой мебелью. Входные группы адаптированы для маломобильных жителей и семей с детьми, а современные лифты обеспечивают дополнительный комфорт в повседневной жизни.
+
+В комплексе представлен широкий выбор квартир - от компактных студий до просторных трёхкомнатных вариантов. Многие планировки предусматривают возможность гибкой организации пространства, позволяя адаптировать квартиру под индивидуальные потребности семьи. Также доступны квартиры с балконами и лоджиями.
+
+Особенности комплекса:
+• Природное окружение с лесами и водоёмами рядом
+• Школа на 1500 мест, четыре детских сада и три поликлиники
+• Благоустроенные дворы с игровыми и спортивными зонами
+• Разнообразные планировки квартир
+
+Расположение комплекса:
+• 8 км от МКАД по Щёлковскому шоссе
+• 25 минут на автомобиле до метро «Щёлковская»
+• 11 минут на автомобиле до станции «Балашиха»</description>
+    <image>https://mestozakaza.github.io/xml-feed-repo/ya-realty-feed/1/photos/5/9c27c6ceee64d62e.jpg</image>
+    <image>https://mestozakaza.github.io/xml-feed-repo/ya-realty-feed/1/photos/5/f6b9d0427817915e.jpg</image>
+    <image>https://mestozakaza.github.io/xml-feed-repo/ya-realty-feed/1/photos/5/9b1303ed08ecbe09.jpg</image>
+    <image>https://mestozakaza.github.io/xml-feed-repo/ya-realty-feed/1/photos/5/aa223d2c52ae6a1b.jpg</image>
+    <image>https://mestozakaza.github.io/xml-feed-repo/ya-realty-feed/1/photos/5/5f15ac06fcee9141.jpg</image>
+    <image>https://mestozakaza.github.io/xml-feed-repo/ya-realty-feed/1/photos/5/a86f35c7c9884181.jpg</image>
+    <image>https://mestozakaza.github.io/xml-feed-repo/ya-realty-feed/1/photos/5/2c852c8912ff4844.jpg</image>
+    <image>https://mestozakaza.github.io/xml-feed-repo/ya-realty-feed/1/photos/5/4c94c5186ee4ee69.jpg</image>
+    <image>https://mestozakaza.github.io/xml-feed-repo/ya-realty-feed/1/photos/5/68d88b35fa895375.jpg</image>
+    <image>https://mestozakaza.github.io/xml-feed-repo/ya-realty-feed/1/photos/5/5e12f2f2f4e24d5c.jpg</image>
+    <image>https://mestozakaza.github.io/xml-feed-repo/ya-realty-feed/1/photos/5/9c6997a609f2d462.jpg</image>
+    <image>https://mestozakaza.github.io/xml-feed-repo/ya-realty-feed/1/photos/5/bef5c8b80e172fb2.jpg</image>
+    <image>https://mestozakaza.github.io/xml-feed-repo/ya-realty-feed/1/photos/5/06b63fd644cc8e35.jpg</image>
+    <image>https://mestozakaza.github.io/xml-feed-repo/ya-realty-feed/1/photos/5/732b867d0f8288f3.jpg</image>
+    <image>https://mestozakaza.github.io/xml-feed-repo/ya-realty-feed/1/photos/5/f87c90ef3b8fc407.jpg</image>
+    <image>https://mestozakaza.github.io/xml-feed-repo/ya-realty-feed/1/photos/5/2f9d2361dace52e1.jpg</image>
+    <image>https://mestozakaza.github.io/xml-feed-repo/ya-realty-feed/1/photos/5/98382ba5aa047df4.jpg</image>
+    <image>https://mestozakaza.github.io/xml-feed-repo/ya-realty-feed/1/photos/5/dc5d9b34cfcdbbe5.jpg</image>
+  </offer>
+  <offer internal-id="6">
+    <url>http://127.0.0.1:5000/object/6</url>
+    <type>продажа</type>
+    <property-type>жилая</property-type>
+    <category>квартира</category>
+    <creation-date>2026-12-06T15:08:36+03:00</creation-date>
+    <location>
+      <country>Россия</country>
+      <region>Московская область</region>
+      <locality-name>Балашиха</locality-name>
+      <address>ул. Трубецкая, стр. 8</address>
+      <latitude>55.833230</latitude>
+      <longitude>37.953190</longitude>
+    </location>
+    <sales-agent>
+      <phone>+79956281401</phone>
+      <category>agent</category>
+      <organization>Агент</organization>
+    </sales-agent>
+    <price>
+      <value>7193701</value>
+      <currency>RUB</currency>
+    </price>
+    <deal-status>вторичная продажа</deal-status>
+    <area>
+      <value>37.2</value>
+      <unit>кв. м</unit>
+    </area>
+    <rooms>1</rooms>
+    <floor>6</floor>
+    <floors-total>25</floors-total>
+    <building-type>монолит</building-type>
+    <ceiling-height>2.6</ceiling-height>
+    <description>Продаётся 1-комнатная квартира №1364, площадью 37,22 м², на 6 этаже в ЖК «Гранель Пехра» корпус 8. Стоимость - от 7 193 701 руб. Квартира без отделки, планировка односторонняя, окна на улицу.
+
+Квартиры в жилом комплексе «Гранель Пехра» в северной части Балашихи от застройщика.
+
+«Гранель Пехра» - современный жилой комплекс, расположенный всего в 8 км от МКАД по Щёлковскому шоссе. Проект сочетает преимущества развитой городской среды и природного окружения: рядом находятся лесные массивы, водоёмы и прогулочные зоны. На территории уже работают детские сады, школа искусств, поликлиника и объекты повседневной инфраструктуры.
+
+Комплекс объединяет 12 монолитных домов переменной этажности и формирует полноценную среду для комфортной жизни. Архитектурная концепция сочетает современные урбанистические решения, выразительные фасады и продуманную организацию пространства. Дома расположены таким образом, чтобы во дворах было больше естественного света, а жители могли наслаждаться уютной и приватной атмосферой.
+
+Транспортная доступность позволяет быстро добраться как до Москвы, так и до ключевых объектов Балашихи. До станции метро «Щёлковская» можно доехать примерно за 25 минут на автомобиле, до железнодорожной станции Балашиха - за 11 минут. Близость Щёлковского шоссе обеспечивает удобный выезд в сторону столицы и других районов Подмосковья.
+
+На территории комплекса предусмотрена развитая инфраструктура для комфортной жизни всей семьи. Проект включает школу на 1500 учащихся, четыре детских сада и три поликлиники. На первых этажах домов располагаются магазины, кафе, салоны красоты, пункты выдачи заказов и другие сервисы, необходимые каждый день.
+
+Особое внимание уделено благоустройству территории. Просторные дворы объединяют детские игровые площадки, спортивные зоны и места для отдыха. Озеленение, прогулочные маршруты и продуманное зонирование создают комфортную среду для прогулок, активного образа жизни и спокойного отдыха рядом с домом.
+
+Для жителей предусмотрены стильные лобби с современным дизайном и зонами ожидания с мягкой мебелью. Входные группы адаптированы для маломобильных жителей и семей с детьми, а современные лифты обеспечивают дополнительный комфорт в повседневной жизни.
+
+В комплексе представлен широкий выбор квартир - от компактных студий до просторных трёхкомнатных вариантов. Многие планировки предусматривают возможность гибкой организации пространства, позволяя адаптировать квартиру под индивидуальные потребности семьи. Также доступны квартиры с балконами и лоджиями.
+
+Особенности комплекса:
+• Природное окружение с лесами и водоёмами рядом
+• Школа на 1500 мест, четыре детских сада и три поликлиники
+• Благоустроенные дворы с игровыми и спортивными зонами
+• Разнообразные планировки квартир
+
+Расположение комплекса:
+• 8 км от МКАД по Щёлковскому шоссе
+• 25 минут на автомобиле до метро «Щёлковская»
+• 11 минут на автомобиле до станции «Балашиха»</description>
+    <image>https://mestozakaza.github.io/xml-feed-repo/ya-realty-feed/1/photos/6/52c84ddf548d0da6.jpg</image>
+    <image>https://mestozakaza.github.io/xml-feed-repo/ya-realty-feed/1/photos/6/f6b9d0427817915e.jpg</image>
+    <image>https://mestozakaza.github.io/xml-feed-repo/ya-realty-feed/1/photos/6/b04169b374f92671.jpg</image>
+    <image>https://mestozakaza.github.io/xml-feed-repo/ya-realty-feed/1/photos/6/8fd53799fb95f3b0.jpg</image>
+    <image>https://mestozakaza.github.io/xml-feed-repo/ya-realty-feed/1/photos/6/5f15ac06fcee9141.jpg</image>
+    <image>https://mestozakaza.github.io/xml-feed-repo/ya-realty-feed/1/photos/6/a86f35c7c9884181.jpg</image>
+    <image>https://mestozakaza.github.io/xml-feed-repo/ya-realty-feed/1/photos/6/e824a96a59f85ba8.jpg</image>
+    <image>https://mestozakaza.github.io/xml-feed-repo/ya-realty-feed/1/photos/6/4c94c5186ee4ee69.jpg</image>
+    <image>https://mestozakaza.github.io/xml-feed-repo/ya-realty-feed/1/photos/6/68d88b35fa895375.jpg</image>
+    <image>https://mestozakaza.github.io/xml-feed-repo/ya-realty-feed/1/photos/6/5e12f2f2f4e24d5c.jpg</image>
+    <image>https://mestozakaza.github.io/xml-feed-repo/ya-realty-feed/1/photos/6/d6e5d6a6146d88c0.jpg</image>
+    <image>https://mestozakaza.github.io/xml-feed-repo/ya-realty-feed/1/photos/6/bef5c8b80e172fb2.jpg</image>
+    <image>https://mestozakaza.github.io/xml-feed-repo/ya-realty-feed/1/photos/6/06b63fd644cc8e35.jpg</image>
+    <image>https://mestozakaza.github.io/xml-feed-repo/ya-realty-feed/1/photos/6/732b867d0f8288f3.jpg</image>
+    <image>https://mestozakaza.github.io/xml-feed-repo/ya-realty-feed/1/photos/6/39fc6ef2b2c513b7.jpg</image>
+    <image>https://mestozakaza.github.io/xml-feed-repo/ya-realty-feed/1/photos/6/ff998f8bd3b5bf51.jpg</image>
+    <image>https://mestozakaza.github.io/xml-feed-repo/ya-realty-feed/1/photos/6/f4bce0945a28de73.jpg</image>
+    <image>https://mestozakaza.github.io/xml-feed-repo/ya-realty-feed/1/photos/6/dc5d9b34cfcdbbe5.jpg</image>
+  </offer>
+  <offer internal-id="7">
+    <url>http://127.0.0.1:5000/object/7</url>
+    <type>продажа</type>
+    <property-type>жилая</property-type>
+    <category>квартира</category>
+    <creation-date>2026-12-06T15:08:36+03:00</creation-date>
+    <location>
+      <country>Россия</country>
+      <region>Московская область</region>
+      <locality-name>Балашиха</locality-name>
+      <address>ул. Трубецкая, стр. 8</address>
+      <latitude>55.833230</latitude>
+      <longitude>37.953190</longitude>
+    </location>
+    <sales-agent>
+      <phone>+79956281401</phone>
+      <category>agent</category>
+      <organization>Агент</organization>
+    </sales-agent>
+    <price>
+      <value>7255549</value>
+      <currency>RUB</currency>
+    </price>
+    <deal-status>вторичная продажа</deal-status>
+    <area>
+      <value>37.5</value>
+      <unit>кв. м</unit>
+    </area>
+    <rooms>1</rooms>
+    <floor>5</floor>
+    <floors-total>25</floors-total>
+    <building-type>монолит</building-type>
+    <ceiling-height>2.6</ceiling-height>
+    <description>Продаётся 1-комнатная квартира №32, площадью 37,54 м², на 5 этаже в ЖК «Гранель Пехра» корпус 8. Стоимость - от 7 255 549 руб. Квартира без отделки, планировка односторонняя, окна во двор.
+
+Квартиры в жилом комплексе «Гранель Пехра» в северной части Балашихи от застройщика.
+
+«Гранель Пехра» - современный жилой комплекс, расположенный всего в 8 км от МКАД по Щёлковскому шоссе. Проект сочетает преимущества развитой городской среды и природного окружения: рядом находятся лесные массивы, водоёмы и прогулочные зоны. На территории уже работают детские сады, школа искусств, поликлиника и объекты повседневной инфраструктуры.
+
+Комплекс объединяет 12 монолитных домов переменной этажности и формирует полноценную среду для комфортной жизни. Архитектурная концепция сочетает современные урбанистические решения, выразительные фасады и продуманную организацию пространства. Дома расположены таким образом, чтобы во дворах было больше естественного света, а жители могли наслаждаться уютной и приватной атмосферой.
+
+Транспортная доступность позволяет быстро добраться как до Москвы, так и до ключевых объектов Балашихи. До станции метро «Щёлковская» можно доехать примерно за 25 минут на автомобиле, до железнодорожной станции Балашиха - за 11 минут. Близость Щёлковского шоссе обеспечивает удобный выезд в сторону столицы и других районов Подмосковья.
+
+На территории комплекса предусмотрена развитая инфраструктура для комфортной жизни всей семьи. Проект включает школу на 1500 учащихся, четыре детских сада и три поликлиники. На первых этажах домов располагаются магазины, кафе, салоны красоты, пункты выдачи заказов и другие сервисы, необходимые каждый день.
+
+Особое внимание уделено благоустройству территории. Просторные дворы объединяют детские игровые площадки, спортивные зоны и места для отдыха. Озеленение, прогулочные маршруты и продуманное зонирование создают комфортную среду для прогулок, активного образа жизни и спокойного отдыха рядом с домом.
+
+Для жителей предусмотрены стильные лобби с современным дизайном и зонами ожидания с мягкой мебелью. Входные группы адаптированы для маломобильных жителей и семей с детьми, а современные лифты обеспечивают дополнительный комфорт в повседневной жизни.
+
+В комплексе представлен широкий выбор квартир - от компактных студий до просторных трёхкомнатных вариантов. Многие планировки предусматривают возможность гибкой организации пространства, позволяя адаптировать квартиру под индивидуальные потребности семьи. Также доступны квартиры с балконами и лоджиями.
+
+Особенности комплекса:
+• Природное окружение с лесами и водоёмами рядом
+• Школа на 1500 мест, четыре детских сада и три поликлиники
+• Благоустроенные дворы с игровыми и спортивными зонами
+• Разнообразные планировки квартир
+
+Расположение комплекса:
+• 8 км от МКАД по Щёлковскому шоссе
+• 25 минут на автомобиле до метро «Щёлковская»
+• 11 минут на автомобиле до станции «Балашиха»</description>
+    <image>https://mestozakaza.github.io/xml-feed-repo/ya-realty-feed/1/photos/7/9c27c6ceee64d62e.jpg</image>
+    <image>https://mestozakaza.github.io/xml-feed-repo/ya-realty-feed/1/photos/7/f6b9d0427817915e.jpg</image>
+    <image>https://mestozakaza.github.io/xml-feed-repo/ya-realty-feed/1/photos/7/b04169b374f92671.jpg</image>
+    <image>https://mestozakaza.github.io/xml-feed-repo/ya-realty-feed/1/photos/7/8fd53799fb95f3b0.jpg</image>
+    <image>https://mestozakaza.github.io/xml-feed-repo/ya-realty-feed/1/photos/7/5f15ac06fcee9141.jpg</image>
+    <image>https://mestozakaza.github.io/xml-feed-repo/ya-realty-feed/1/photos/7/a86f35c7c9884181.jpg</image>
+    <image>https://mestozakaza.github.io/xml-feed-repo/ya-realty-feed/1/photos/7/e824a96a59f85ba8.jpg</image>
+    <image>https://mestozakaza.github.io/xml-feed-repo/ya-realty-feed/1/photos/7/4c94c5186ee4ee69.jpg</image>
+    <image>https://mestozakaza.github.io/xml-feed-repo/ya-realty-feed/1/photos/7/68d88b35fa895375.jpg</image>
+    <image>https://mestozakaza.github.io/xml-feed-repo/ya-realty-feed/1/photos/7/5e12f2f2f4e24d5c.jpg</image>
+    <image>https://mestozakaza.github.io/xml-feed-repo/ya-realty-feed/1/photos/7/d6e5d6a6146d88c0.jpg</image>
+    <image>https://mestozakaza.github.io/xml-feed-repo/ya-realty-feed/1/photos/7/bef5c8b80e172fb2.jpg</image>
+    <image>https://mestozakaza.github.io/xml-feed-repo/ya-realty-feed/1/photos/7/06b63fd644cc8e35.jpg</image>
+    <image>https://mestozakaza.github.io/xml-feed-repo/ya-realty-feed/1/photos/7/732b867d0f8288f3.jpg</image>
+    <image>https://mestozakaza.github.io/xml-feed-repo/ya-realty-feed/1/photos/7/1e55d5ee96724cf6.jpg</image>
+    <image>https://mestozakaza.github.io/xml-feed-repo/ya-realty-feed/1/photos/7/c4df2d2f530ebba0.jpg</image>
+    <image>https://mestozakaza.github.io/xml-feed-repo/ya-realty-feed/1/photos/7/cad79bc3948823cd.jpg</image>
+    <image>https://mestozakaza.github.io/xml-feed-repo/ya-realty-feed/1/photos/7/8a18ea1e34a9071f.jpg</image>
+  </offer>
+  <offer internal-id="8">
+    <url>http://127.0.0.1:5000/object/8</url>
+    <type>продажа</type>
+    <property-type>жилая</property-type>
+    <category>квартира</category>
+    <creation-date>2026-12-06T15:08:36+03:00</creation-date>
+    <location>
+      <country>Россия</country>
+      <region>Московская область</region>
+      <locality-name>Балашиха</locality-name>
+      <address>ул. Трубецкая, стр. 8</address>
+      <latitude>55.833230</latitude>
+      <longitude>37.953190</longitude>
+    </location>
+    <sales-agent>
+      <phone>+79956281401</phone>
+      <category>agent</category>
+      <organization>Агент</organization>
+    </sales-agent>
+    <price>
+      <value>10070995</value>
+      <currency>RUB</currency>
+    </price>
+    <deal-status>вторичная продажа</deal-status>
+    <area>
+      <value>53.5</value>
+      <unit>кв. м</unit>
+    </area>
+    <rooms>2</rooms>
+    <floor>2</floor>
+    <floors-total>25</floors-total>
+    <building-type>монолит</building-type>
+    <ceiling-height>2.6</ceiling-height>
+    <description>Продаётся 2-комнатная квартира №788, площадью 53,45 м², на 2 этаже в ЖК «Гранель Пехра» корпус 8. Стоимость - от 10 070 995 руб. Квартира без отделки, планировка распашная, окна во двор.
+
+Квартиры в жилом комплексе «Гранель Пехра» в северной части Балашихи от застройщика.
+
+«Гранель Пехра» - современный жилой комплекс, расположенный всего в 8 км от МКАД по Щёлковскому шоссе. Проект сочетает преимущества развитой городской среды и природного окружения: рядом находятся лесные массивы, водоёмы и прогулочные зоны. На территории уже работают детские сады, школа искусств, поликлиника и объекты повседневной инфраструктуры.
+
+Комплекс объединяет 12 монолитных домов переменной этажности и формирует полноценную среду для комфортной жизни. Архитектурная концепция сочетает современные урбанистические решения, выразительные фасады и продуманную организацию пространства. Дома расположены таким образом, чтобы во дворах было больше естественного света, а жители могли наслаждаться уютной и приватной атмосферой.
+
+Транспортная доступность позволяет быстро добраться как до Москвы, так и до ключевых объектов Балашихи. До станции метро «Щёлковская» можно доехать примерно за 25 минут на автомобиле, до железнодорожной станции Балашиха - за 11 минут. Близость Щёлковского шоссе обеспечивает удобный выезд в сторону столицы и других районов Подмосковья.
+
+На территории комплекса предусмотрена развитая инфраструктура для комфортной жизни всей семьи. Проект включает школу на 1500 учащихся, четыре детских сада и три поликлиники. На первых этажах домов располагаются магазины, кафе, салоны красоты, пункты выдачи заказов и другие сервисы, необходимые каждый день.
+
+Особое внимание уделено благоустройству территории. Просторные дворы объединяют детские игровые площадки, спортивные зоны и места для отдыха. Озеленение, прогулочные маршруты и продуманное зонирование создают комфортную среду для прогулок, активного образа жизни и спокойного отдыха рядом с домом.
+
+Для жителей предусмотрены стильные лобби с современным дизайном и зонами ожидания с мягкой мебелью. Входные группы адаптированы для маломобильных жителей и семей с детьми, а современные лифты обеспечивают дополнительный комфорт в повседневной жизни.
+
+В комплексе представлен широкий выбор квартир - от компактных студий до просторных трёхкомнатных вариантов. Многие планировки предусматривают возможность гибкой организации пространства, позволяя адаптировать квартиру под индивидуальные потребности семьи. Также доступны квартиры с балконами и лоджиями.
+
+Особенности комплекса:
+• Природное окружение с лесами и водоёмами рядом
+• Школа на 1500 мест, четыре детских сада и три поликлиники
+• Благоустроенные дворы с игровыми и спортивными зонами
+• Разнообразные планировки квартир
+
+Расположение комплекса:
+• 8 км от МКАД по Щёлковскому шоссе
+• 25 минут на автомобиле до метро «Щёлковская»
+• 11 минут на автомобиле до станции «Балашиха»</description>
+    <image>https://mestozakaza.github.io/xml-feed-repo/ya-realty-feed/1/photos/8/9c27c6ceee64d62e.jpg</image>
+    <image>https://mestozakaza.github.io/xml-feed-repo/ya-realty-feed/1/photos/8/f6b9d0427817915e.jpg</image>
+    <image>https://mestozakaza.github.io/xml-feed-repo/ya-realty-feed/1/photos/8/b04169b374f92671.jpg</image>
+    <image>https://mestozakaza.github.io/xml-feed-repo/ya-realty-feed/1/photos/8/8fd53799fb95f3b0.jpg</image>
+    <image>https://mestozakaza.github.io/xml-feed-repo/ya-realty-feed/1/photos/8/5f15ac06fcee9141.jpg</image>
+    <image>https://mestozakaza.github.io/xml-feed-repo/ya-realty-feed/1/photos/8/a86f35c7c9884181.jpg</image>
+    <image>https://mestozakaza.github.io/xml-feed-repo/ya-realty-feed/1/photos/8/a58042c1bbe4c997.jpg</image>
+    <image>https://mestozakaza.github.io/xml-feed-repo/ya-realty-feed/1/photos/8/4cf07d83917dc1f0.jpg</image>
+    <image>https://mestozakaza.github.io/xml-feed-repo/ya-realty-feed/1/photos/8/68d88b35fa895375.jpg</image>
+    <image>https://mestozakaza.github.io/xml-feed-repo/ya-realty-feed/1/photos/8/5e12f2f2f4e24d5c.jpg</image>
+    <image>https://mestozakaza.github.io/xml-feed-repo/ya-realty-feed/1/photos/8/d6e5d6a6146d88c0.jpg</image>
+    <image>https://mestozakaza.github.io/xml-feed-repo/ya-realty-feed/1/photos/8/c0b2514205fc2362.jpg</image>
+    <image>https://mestozakaza.github.io/xml-feed-repo/ya-realty-feed/1/photos/8/06b63fd644cc8e35.jpg</image>
+    <image>https://mestozakaza.github.io/xml-feed-repo/ya-realty-feed/1/photos/8/732b867d0f8288f3.jpg</image>
+    <image>https://mestozakaza.github.io/xml-feed-repo/ya-realty-feed/1/photos/8/d561151893c19dcc.jpg</image>
+    <image>https://mestozakaza.github.io/xml-feed-repo/ya-realty-feed/1/photos/8/6d50d8f35bc60265.jpg</image>
+    <image>https://mestozakaza.github.io/xml-feed-repo/ya-realty-feed/1/photos/8/1f774ea5107adc43.jpg</image>
+    <image>https://mestozakaza.github.io/xml-feed-repo/ya-realty-feed/1/photos/8/9d5ef0fc618dc197.jpg</image>
+  </offer>
+  <offer internal-id="9">
+    <url>http://127.0.0.1:5000/object/9</url>
+    <type>продажа</type>
+    <property-type>жилая</property-type>
+    <category>квартира</category>
+    <creation-date>2026-12-06T15:08:36+03:00</creation-date>
+    <location>
+      <country>Россия</country>
+      <region>Московская область</region>
+      <locality-name>Балашиха</locality-name>
+      <address>ул. Трубецкая, стр. 8</address>
+      <latitude>55.833230</latitude>
+      <longitude>37.953190</longitude>
+    </location>
+    <sales-agent>
+      <phone>+79956281401</phone>
+      <category>agent</category>
+      <organization>Агент</organization>
+    </sales-agent>
+    <price>
+      <value>10317823</value>
+      <currency>RUB</currency>
+    </price>
+    <deal-status>вторичная продажа</deal-status>
+    <area>
+      <value>54.8</value>
+      <unit>кв. м</unit>
+    </area>
+    <rooms>2</rooms>
+    <floor>2</floor>
+    <floors-total>25</floors-total>
+    <building-type>монолит</building-type>
+    <ceiling-height>2.6</ceiling-height>
+    <description>Продаётся 2-комнатная квартира №384, площадью 54,76 м², на 2 этаже в ЖК «Гранель Пехра» корпус 8. Стоимость - от 10 317 823 руб. Квартира без отделки, планировка распашная, окна во двор.
+
+Квартиры в жилом комплексе «Гранель Пехра» в северной части Балашихи от застройщика.
+
+«Гранель Пехра» - современный жилой комплекс, расположенный всего в 8 км от МКАД по Щёлковскому шоссе. Проект сочетает преимущества развитой городской среды и природного окружения: рядом находятся лесные массивы, водоёмы и прогулочные зоны. На территории уже работают детские сады, школа искусств, поликлиника и объекты повседневной инфраструктуры.
+
+Комплекс объединяет 12 монолитных домов переменной этажности и формирует полноценную среду для комфортной жизни. Архитектурная концепция сочетает современные урбанистические решения, выразительные фасады и продуманную организацию пространства. Дома расположены таким образом, чтобы во дворах было больше естественного света, а жители могли наслаждаться уютной и приватной атмосферой.
+
+Транспортная доступность позволяет быстро добраться как до Москвы, так и до ключевых объектов Балашихи. До станции метро «Щёлковская» можно доехать примерно за 25 минут на автомобиле, до железнодорожной станции Балашиха - за 11 минут. Близость Щёлковского шоссе обеспечивает удобный выезд в сторону столицы и других районов Подмосковья.
+
+На территории комплекса предусмотрена развитая инфраструктура для комфортной жизни всей семьи. Проект включает школу на 1500 учащихся, четыре детских сада и три поликлиники. На первых этажах домов располагаются магазины, кафе, салоны красоты, пункты выдачи заказов и другие сервисы, необходимые каждый день.
+
+Особое внимание уделено благоустройству территории. Просторные дворы объединяют детские игровые площадки, спортивные зоны и места для отдыха. Озеленение, прогулочные маршруты и продуманное зонирование создают комфортную среду для прогулок, активного образа жизни и спокойного отдыха рядом с домом.
+
+Для жителей предусмотрены стильные лобби с современным дизайном и зонами ожидания с мягкой мебелью. Входные группы адаптированы для маломобильных жителей и семей с детьми, а современные лифты обеспечивают дополнительный комфорт в повседневной жизни.
+
+В комплексе представлен широкий выбор квартир - от компактных студий до просторных трёхкомнатных вариантов. Многие планировки предусматривают возможность гибкой организации пространства, позволяя адаптировать квартиру под индивидуальные потребности семьи. Также доступны квартиры с балконами и лоджиями.
+
+Особенности комплекса:
+• Природное окружение с лесами и водоёмами рядом
+• Школа на 1500 мест, четыре детских сада и три поликлиники
+• Благоустроенные дворы с игровыми и спортивными зонами
+• Разнообразные планировки квартир
+
+Расположение комплекса:
+• 8 км от МКАД по Щёлковскому шоссе
+• 25 минут на автомобиле до метро «Щёлковская»
+• 11 минут на автомобиле до станции «Балашиха»</description>
+    <image>https://mestozakaza.github.io/xml-feed-repo/ya-realty-feed/1/photos/9/9c27c6ceee64d62e.jpg</image>
+    <image>https://mestozakaza.github.io/xml-feed-repo/ya-realty-feed/1/photos/9/f6b9d0427817915e.jpg</image>
+    <image>https://mestozakaza.github.io/xml-feed-repo/ya-realty-feed/1/photos/9/b04169b374f92671.jpg</image>
+    <image>https://mestozakaza.github.io/xml-feed-repo/ya-realty-feed/1/photos/9/9d6daa4eb93c2a32.jpg</image>
+    <image>https://mestozakaza.github.io/xml-feed-repo/ya-realty-feed/1/photos/9/5f15ac06fcee9141.jpg</image>
+    <image>https://mestozakaza.github.io/xml-feed-repo/ya-realty-feed/1/photos/9/a86f35c7c9884181.jpg</image>
+    <image>https://mestozakaza.github.io/xml-feed-repo/ya-realty-feed/1/photos/9/e824a96a59f85ba8.jpg</image>
+    <image>https://mestozakaza.github.io/xml-feed-repo/ya-realty-feed/1/photos/9/4c94c5186ee4ee69.jpg</image>
+    <image>https://mestozakaza.github.io/xml-feed-repo/ya-realty-feed/1/photos/9/68d88b35fa895375.jpg</image>
+    <image>https://mestozakaza.github.io/xml-feed-repo/ya-realty-feed/1/photos/9/5e12f2f2f4e24d5c.jpg</image>
+    <image>https://mestozakaza.github.io/xml-feed-repo/ya-realty-feed/1/photos/9/d6e5d6a6146d88c0.jpg</image>
+    <image>https://mestozakaza.github.io/xml-feed-repo/ya-realty-feed/1/photos/9/bef5c8b80e172fb2.jpg</image>
+    <image>https://mestozakaza.github.io/xml-feed-repo/ya-realty-feed/1/photos/9/06acb7024b0e481a.jpg</image>
+    <image>https://mestozakaza.github.io/xml-feed-repo/ya-realty-feed/1/photos/9/732b867d0f8288f3.jpg</image>
+    <image>https://mestozakaza.github.io/xml-feed-repo/ya-realty-feed/1/photos/9/619af10bcdedc31e.jpg</image>
+    <image>https://mestozakaza.github.io/xml-feed-repo/ya-realty-feed/1/photos/9/975357481545d7b7.jpg</image>
+    <image>https://mestozakaza.github.io/xml-feed-repo/ya-realty-feed/1/photos/9/a68d971459b644f5.jpg</image>
+    <image>https://mestozakaza.github.io/xml-feed-repo/ya-realty-feed/1/photos/9/9d5ef0fc618dc197.jpg</image>
+  </offer>
+  <offer internal-id="10">
+    <url>http://127.0.0.1:5000/object/10</url>
+    <type>продажа</type>
+    <property-type>жилая</property-type>
+    <category>квартира</category>
+    <creation-date>2026-12-06T15:08:36+03:00</creation-date>
+    <location>
+      <country>Россия</country>
+      <region>Московская область</region>
+      <locality-name>Балашиха</locality-name>
+      <address>ул. Полковника Глазунова, стр. 9</address>
+      <latitude>55.815040</latitude>
+      <longitude>37.209120</longitude>
+    </location>
+    <sales-agent>
+      <phone>+79956281401</phone>
+      <category>agent</category>
+      <organization>Агент</organization>
+    </sales-agent>
+    <price>
+      <value>7218825</value>
+      <currency>RUB</currency>
+    </price>
+    <deal-status>вторичная продажа</deal-status>
+    <area>
+      <value>32.8</value>
+      <unit>кв. м</unit>
+    </area>
+    <studio>true</studio>
+    <floor>1</floor>
+    <floors-total>6</floors-total>
+    <building-type>монолит</building-type>
+    <ceiling-height>2.9</ceiling-height>
+    <description>Продаётся студия №22, площадью 32,84 м², на 1 этаже в ЖК «Гранель Аникеевский» корпус 9. Стоимость - от 7 218 825 руб. Квартира без отделки, планировка односторонняя, окна на улицу.
+
+Квартиры в ЖК комфорт-класса «Гранель Аникеевский» всего в 12 км от МКАД от застройщика.
+
+Жилой квартал комфорт-класса «Гранель Аникеевский» расположен в экологически благоприятном районе Подмосковья, между Новорижским и Волоколамским шоссе. Проект окружён вековыми сосновыми лесами и сочетает преимущества загородной жизни с удобным доступом к Москве.
+
+Архитектурная концепция квартала объединяет мало- и среднеэтажную застройку. Первая очередь включает уютные дома высотой 4-7 этажей с зелёными дворами, а в дальнейшем проект дополнят современные корпуса до 14 этажей. Натуральные оттенки фасадов гармонично вписываются в окружающий природный ландшафт, подчёркивая атмосферу спокойствия и уединения.
+
+На территории комплекса предусмотрена полноценная инфраструктура для комфортной жизни. Рядом с домом разместятся магазины, пекарни, кофейни, аптеки и другие объекты повседневного спроса. Для семей с детьми строятся детский сад и поликлиника, а в окружении уже работают образовательные и медицинские учреждения.
+
+Особое внимание уделено благоустройству территории. Во дворах появятся современные детские площадки, спортивные зоны и пространства для отдыха. Озеленение продолжает природный характер локации: на территории высаживаются сосны, ели и можжевельники, создавая единое пространство с окружающим хвойным лесом.
+
+Для жителей предусмотрены стильные лобби с зонами ожидания, современные лифты и широкий выбор планировочных решений - от компактных студий до просторных семейных квартир евроформата. В некоторых корпусах доступны квартиры с готовой отделкой.
+
+Преимущества комплекса:
+• Экологически чистый район рядом с хвойным лесом
+• Мало- и среднеэтажная застройка
+• Детский сад и поликлиника на территории
+• Детские и спортивные площадки
+• Разнообразные планировки и квартиры с отделкой
+
+Расположение комплекса:
+• От 5 минут на автомобиле до станции МЦД-2 «Аникеевка»
+• Удобный выезд на Новорижское и Волоколамское шоссе
+• 12 км до МКАД
+• Перспектива открытия станций Рублёво-Архангельской линии метро</description>
+    <image>https://mestozakaza.github.io/xml-feed-repo/ya-realty-feed/1/photos/10/0018358c93900a70.jpg</image>
+    <image>https://mestozakaza.github.io/xml-feed-repo/ya-realty-feed/1/photos/10/e54b994f51c94346.jpg</image>
+    <image>https://mestozakaza.github.io/xml-feed-repo/ya-realty-feed/1/photos/10/e2c5544312dfdf0c.jpg</image>
+    <image>https://mestozakaza.github.io/xml-feed-repo/ya-realty-feed/1/photos/10/4b89ee2fe6789d5b.jpg</image>
+    <image>https://mestozakaza.github.io/xml-feed-repo/ya-realty-feed/1/photos/10/e0627ef673082bce.jpg</image>
+    <image>https://mestozakaza.github.io/xml-feed-repo/ya-realty-feed/1/photos/10/3a835dc5ee68c202.jpg</image>
+    <image>https://mestozakaza.github.io/xml-feed-repo/ya-realty-feed/1/photos/10/8ae1f22e271ff1a8.jpg</image>
+    <image>https://mestozakaza.github.io/xml-feed-repo/ya-realty-feed/1/photos/10/ba7ec0c5c9341541.jpg</image>
+    <image>https://mestozakaza.github.io/xml-feed-repo/ya-realty-feed/1/photos/10/45c3d19ed62db183.jpg</image>
+    <image>https://mestozakaza.github.io/xml-feed-repo/ya-realty-feed/1/photos/10/e156f587274746bf.jpg</image>
+    <image>https://mestozakaza.github.io/xml-feed-repo/ya-realty-feed/1/photos/10/08cc8125c7af8c7b.jpg</image>
+    <image>https://mestozakaza.github.io/xml-feed-repo/ya-realty-feed/1/photos/10/af3b01f5d207b9ff.jpg</image>
+    <image>https://mestozakaza.github.io/xml-feed-repo/ya-realty-feed/1/photos/10/3dd27f59707f7a9f.jpg</image>
+    <image>https://mestozakaza.github.io/xml-feed-repo/ya-realty-feed/1/photos/10/f9d62b0e5b73ec87.jpg</image>
+    <image>https://mestozakaza.github.io/xml-feed-repo/ya-realty-feed/1/photos/10/4f95e005cee4ab95.jpg</image>
+    <image>https://mestozakaza.github.io/xml-feed-repo/ya-realty-feed/1/photos/10/194d73e61aed3599.jpg</image>
+    <image>https://mestozakaza.github.io/xml-feed-repo/ya-realty-feed/1/photos/10/651eca6d95bb9011.jpg</image>
+    <image>https://mestozakaza.github.io/xml-feed-repo/ya-realty-feed/1/photos/10/882f6a42a034ff57.jpg</image>
+    <image>https://mestozakaza.github.io/xml-feed-repo/ya-realty-feed/1/photos/10/c2f52d22ac3f62a6.jpg</image>
+  </offer>
+  <offer internal-id="11">
+    <url>http://127.0.0.1:5000/object/11</url>
+    <type>продажа</type>
+    <property-type>жилая</property-type>
+    <category>квартира</category>
+    <creation-date>2026-12-06T15:08:36+03:00</creation-date>
+    <location>
+      <country>Россия</country>
+      <region>Московская область</region>
+      <locality-name>Балашиха</locality-name>
+      <address>ул. Полковника Глазунова, стр. 9</address>
+      <latitude>55.815040</latitude>
+      <longitude>37.209120</longitude>
+    </location>
+    <sales-agent>
+      <phone>+79956281401</phone>
+      <category>agent</category>
+      <organization>Агент</organization>
+    </sales-agent>
+    <price>
+      <value>8092075</value>
+      <currency>RUB</currency>
+    </price>
+    <deal-status>вторичная продажа</deal-status>
+    <area>
+      <value>35</value>
+      <unit>кв. м</unit>
+    </area>
+    <rooms>2</rooms>
+    <floor>1</floor>
+    <floors-total>6</floors-total>
+    <building-type>монолит</building-type>
+    <ceiling-height>2.9</ceiling-height>
+    <description>Продаётся 2-комнатная квартира №226, площадью 34,96 м², на 1 этаже в ЖК «Гранель Аникеевский» корпус 9. Стоимость - от 8 092 075 руб. Квартира без отделки, планировка односторонняя, окна на улицу.
+
+Квартиры в ЖК комфорт-класса «Гранель Аникеевский» всего в 12 км от МКАД от застройщика.
+
+Жилой квартал комфорт-класса «Гранель Аникеевский» расположен в экологически благоприятном районе Подмосковья, между Новорижским и Волоколамским шоссе. Проект окружён вековыми сосновыми лесами и сочетает преимущества загородной жизни с удобным доступом к Москве.
+
+Архитектурная концепция квартала объединяет мало- и среднеэтажную застройку. Первая очередь включает уютные дома высотой 4-7 этажей с зелёными дворами, а в дальнейшем проект дополнят современные корпуса до 14 этажей. Натуральные оттенки фасадов гармонично вписываются в окружающий природный ландшафт, подчёркивая атмосферу спокойствия и уединения.
+
+На территории комплекса предусмотрена полноценная инфраструктура для комфортной жизни. Рядом с домом разместятся магазины, пекарни, кофейни, аптеки и другие объекты повседневного спроса. Для семей с детьми строятся детский сад и поликлиника, а в окружении уже работают образовательные и медицинские учреждения.
+
+Особое внимание уделено благоустройству территории. Во дворах появятся современные детские площадки, спортивные зоны и пространства для отдыха. Озеленение продолжает природный характер локации: на территории высаживаются сосны, ели и можжевельники, создавая единое пространство с окружающим хвойным лесом.
+
+Для жителей предусмотрены стильные лобби с зонами ожидания, современные лифты и широкий выбор планировочных решений - от компактных студий до просторных семейных квартир евроформата. В некоторых корпусах доступны квартиры с готовой отделкой.
+
+Преимущества комплекса:
+• Экологически чистый район рядом с хвойным лесом
+• Мало- и среднеэтажная застройка
+• Детский сад и поликлиника на территории
+• Детские и спортивные площадки
+• Разнообразные планировки и квартиры с отделкой
+
+Расположение комплекса:
+• От 5 минут на автомобиле до станции МЦД-2 «Аникеевка»
+• Удобный выезд на Новорижское и Волоколамское шоссе
+• 12 км до МКАД
+• Перспектива открытия станций Рублёво-Архангельской линии метро</description>
+    <image>https://mestozakaza.github.io/xml-feed-repo/ya-realty-feed/1/photos/11/0018358c93900a70.jpg</image>
+    <image>https://mestozakaza.github.io/xml-feed-repo/ya-realty-feed/1/photos/11/e54b994f51c94346.jpg</image>
+    <image>https://mestozakaza.github.io/xml-feed-repo/ya-realty-feed/1/photos/11/e2c5544312dfdf0c.jpg</image>
+    <image>https://mestozakaza.github.io/xml-feed-repo/ya-realty-feed/1/photos/11/d402d06db91c6a18.jpg</image>
+    <image>https://mestozakaza.github.io/xml-feed-repo/ya-realty-feed/1/photos/11/e0627ef673082bce.jpg</image>
+    <image>https://mestozakaza.github.io/xml-feed-repo/ya-realty-feed/1/photos/11/3a835dc5ee68c202.jpg</image>
+    <image>https://mestozakaza.github.io/xml-feed-repo/ya-realty-feed/1/photos/11/0c5843aa0324b083.jpg</image>
+    <image>https://mestozakaza.github.io/xml-feed-repo/ya-realty-feed/1/photos/11/ba7ec0c5c9341541.jpg</image>
+    <image>https://mestozakaza.github.io/xml-feed-repo/ya-realty-feed/1/photos/11/45c3d19ed62db183.jpg</image>
+    <image>https://mestozakaza.github.io/xml-feed-repo/ya-realty-feed/1/photos/11/90b2ca6fc0618e81.jpg</image>
+    <image>https://mestozakaza.github.io/xml-feed-repo/ya-realty-feed/1/photos/11/08cc8125c7af8c7b.jpg</image>
+    <image>https://mestozakaza.github.io/xml-feed-repo/ya-realty-feed/1/photos/11/9b47d4eb979b2dff.jpg</image>
+    <image>https://mestozakaza.github.io/xml-feed-repo/ya-realty-feed/1/photos/11/3dd27f59707f7a9f.jpg</image>
+    <image>https://mestozakaza.github.io/xml-feed-repo/ya-realty-feed/1/photos/11/f9d62b0e5b73ec87.jpg</image>
+    <image>https://mestozakaza.github.io/xml-feed-repo/ya-realty-feed/1/photos/11/4f95e005cee4ab95.jpg</image>
+    <image>https://mestozakaza.github.io/xml-feed-repo/ya-realty-feed/1/photos/11/dc3ab92f274e0a2f.jpg</image>
+    <image>https://mestozakaza.github.io/xml-feed-repo/ya-realty-feed/1/photos/11/d4b26953a8549517.jpg</image>
+    <image>https://mestozakaza.github.io/xml-feed-repo/ya-realty-feed/1/photos/11/4e2733297d26a5be.jpg</image>
+    <image>https://mestozakaza.github.io/xml-feed-repo/ya-realty-feed/1/photos/11/c2f52d22ac3f62a6.jpg</image>
+  </offer>
+  <offer internal-id="12">
+    <url>http://127.0.0.1:5000/object/12</url>
+    <type>продажа</type>
+    <property-type>жилая</property-type>
+    <category>квартира</category>
+    <creation-date>2026-12-06T15:08:36+03:00</creation-date>
+    <location>
+      <country>Россия</country>
+      <region>Московская область</region>
+      <locality-name>Балашиха</locality-name>
+      <address>ул. Полковника Глазунова, стр. 10</address>
+      <latitude>55.816050</latitude>
+      <longitude>37.208100</longitude>
+    </location>
+    <sales-agent>
+      <phone>+79956281401</phone>
+      <category>agent</category>
+      <organization>Агент</organization>
+    </sales-agent>
+    <price>
+      <value>8633494</value>
+      <currency>RUB</currency>
+    </price>
+    <deal-status>вторичная продажа</deal-status>
+    <area>
+      <value>39.8</value>
+      <unit>кв. м</unit>
+    </area>
+    <rooms>2</rooms>
+    <floor>2</floor>
+    <floors-total>6</floors-total>
+    <building-type>монолит</building-type>
+    <ceiling-height>2.8</ceiling-height>
+    <description>Продаётся 2-комнатная квартира №223, площадью 39,81 м², на 2 этаже в ЖК «Гранель Аникеевский» корпус 10. Стоимость - от 8 633 494 руб. Квартира без отделки, планировка односторонняя, окна на улицу.
+
+Квартиры в ЖК комфорт-класса «Гранель Аникеевский» всего в 12 км от МКАД от застройщика.
+
+Жилой квартал комфорт-класса «Гранель Аникеевский» расположен в экологически благоприятном районе Подмосковья, между Новорижским и Волоколамским шоссе. Проект окружён вековыми сосновыми лесами и сочетает преимущества загородной жизни с удобным доступом к Москве.
+
+Архитектурная концепция квартала объединяет мало- и среднеэтажную застройку. Первая очередь включает уютные дома высотой 4-7 этажей с зелёными дворами, а в дальнейшем проект дополнят современные корпуса до 14 этажей. Натуральные оттенки фасадов гармонично вписываются в окружающий природный ландшафт, подчёркивая атмосферу спокойствия и уединения.
+
+На территории комплекса предусмотрена полноценная инфраструктура для комфортной жизни. Рядом с домом разместятся магазины, пекарни, кофейни, аптеки и другие объекты повседневного спроса. Для семей с детьми строятся детский сад и поликлиника, а в окружении уже работают образовательные и медицинские учреждения.
+
+Особое внимание уделено благоустройству территории. Во дворах появятся современные детские площадки, спортивные зоны и пространства для отдыха. Озеленение продолжает природный характер локации: на территории высаживаются сосны, ели и можжевельники, создавая единое пространство с окружающим хвойным лесом.
+
+Для жителей предусмотрены стильные лобби с зонами ожидания, современные лифты и широкий выбор планировочных решений - от компактных студий до просторных семейных квартир евроформата. В некоторых корпусах доступны квартиры с готовой отделкой.
+
+Преимущества комплекса:
+• Экологически чистый район рядом с хвойным лесом
+• Мало- и среднеэтажная застройка
+• Детский сад и поликлиника на территории
+• Детские и спортивные площадки
+• Разнообразные планировки и квартиры с отделкой
+
+Расположение комплекса:
+• От 5 минут на автомобиле до станции МЦД-2 «Аникеевка»
+• Удобный выезд на Новорижское и Волоколамское шоссе
+• 12 км до МКАД
+• Перспектива открытия станций Рублёво-Архангельской линии метро</description>
+    <image>https://mestozakaza.github.io/xml-feed-repo/ya-realty-feed/1/photos/12/0018358c93900a70.jpg</image>
+    <image>https://mestozakaza.github.io/xml-feed-repo/ya-realty-feed/1/photos/12/e54b994f51c94346.jpg</image>
+    <image>https://mestozakaza.github.io/xml-feed-repo/ya-realty-feed/1/photos/12/e2c5544312dfdf0c.jpg</image>
+    <image>https://mestozakaza.github.io/xml-feed-repo/ya-realty-feed/1/photos/12/4b89ee2fe6789d5b.jpg</image>
+    <image>https://mestozakaza.github.io/xml-feed-repo/ya-realty-feed/1/photos/12/e0627ef673082bce.jpg</image>
+    <image>https://mestozakaza.github.io/xml-feed-repo/ya-realty-feed/1/photos/12/dd18b80fc6652045.jpg</image>
+    <image>https://mestozakaza.github.io/xml-feed-repo/ya-realty-feed/1/photos/12/8ae1f22e271ff1a8.jpg</image>
+    <image>https://mestozakaza.github.io/xml-feed-repo/ya-realty-feed/1/photos/12/7cb9175119b320a2.jpg</image>
+    <image>https://mestozakaza.github.io/xml-feed-repo/ya-realty-feed/1/photos/12/2e9056ff31249aff.jpg</image>
+    <image>https://mestozakaza.github.io/xml-feed-repo/ya-realty-feed/1/photos/12/e156f587274746bf.jpg</image>
+    <image>https://mestozakaza.github.io/xml-feed-repo/ya-realty-feed/1/photos/12/08cc8125c7af8c7b.jpg</image>
+    <image>https://mestozakaza.github.io/xml-feed-repo/ya-realty-feed/1/photos/12/af3b01f5d207b9ff.jpg</image>
+    <image>https://mestozakaza.github.io/xml-feed-repo/ya-realty-feed/1/photos/12/3dd27f59707f7a9f.jpg</image>
+    <image>https://mestozakaza.github.io/xml-feed-repo/ya-realty-feed/1/photos/12/f9d62b0e5b73ec87.jpg</image>
+    <image>https://mestozakaza.github.io/xml-feed-repo/ya-realty-feed/1/photos/12/4f95e005cee4ab95.jpg</image>
+    <image>https://mestozakaza.github.io/xml-feed-repo/ya-realty-feed/1/photos/12/6af87c437fd2e4b8.jpg</image>
+    <image>https://mestozakaza.github.io/xml-feed-repo/ya-realty-feed/1/photos/12/75cd2f9c7efbcf58.jpg</image>
+    <image>https://mestozakaza.github.io/xml-feed-repo/ya-realty-feed/1/photos/12/3b8b801ea9acf1ad.jpg</image>
+    <image>https://mestozakaza.github.io/xml-feed-repo/ya-realty-feed/1/photos/12/f745193f635e8773.jpg</image>
+  </offer>
+  <offer internal-id="13">
+    <url>http://127.0.0.1:5000/object/13</url>
+    <type>продажа</type>
+    <property-type>жилая</property-type>
+    <category>квартира</category>
+    <creation-date>2026-12-06T15:08:36+03:00</creation-date>
+    <location>
+      <country>Россия</country>
+      <region>Московская область</region>
+      <locality-name>Балашиха</locality-name>
+      <address>ул. Лукино, стр. 4</address>
+      <latitude>55.835940</latitude>
+      <longitude>37.925450</longitude>
+    </location>
+    <sales-agent>
+      <phone>+79956281401</phone>
+      <category>agent</category>
+      <organization>Агент</organization>
+    </sales-agent>
+    <price>
+      <value>6380852</value>
+      <currency>RUB</currency>
+    </price>
+    <deal-status>вторичная продажа</deal-status>
+    <area>
+      <value>28.6</value>
+      <unit>кв. м</unit>
+    </area>
+    <studio>true</studio>
+    <floor>4</floor>
+    <floors-total>17</floors-total>
+    <building-type>монолит</building-type>
+    <ceiling-height>2.7</ceiling-height>
+    <description>Продаётся студия №33, площадью 28,60 м², на 4 этаже в ЖК «Гранель Алексеевская роща» корпус 4. Стоимость - от 6 380 852 руб. Квартира без отделки, планировка односторонняя, окна на улицу.
+
+Квартиры в ЖК комфорт-класса «Гранель Алексеевская Роща» в Балашихе от застройщика.
+
+Жилой квартал комфорт-класса «Гранель Алексеевская Роща» расположен всего в 6 км от МКАД, рядом с национальным парком «Лосиный Остров». Проект сочетает преимущества развитой городской инфраструктуры и близость к природе: лесные массивы, водоёмы и свежий воздух создают комфортную среду для жизни всей семьи.
+
+В квартале представлены современные жилые дома с выразительной архитектурой и энергоэффективными фасадами. В проекте предусмотрены разнообразные планировочные решения - от компактных студий до просторных семейных квартир с гардеробными, остеклёнными балконами и окнами на две стороны.
+
+На территории комплекса формируется полноценная инфраструктура для повседневной жизни. Для жителей предусмотрены детские сады, школа на 1230 мест, поликлиника, магазины, кафе, аптеки и пункты выдачи заказов. Всё необходимое находится рядом с домом.
+
+Особое внимание уделено благоустройству территории. Во дворах оборудованы современные детские и спортивные площадки, прогулочные аллеи и зоны отдыха. Озеленение с деревьями, кустарниками и цветниками создаёт уютную атмосферу в любое время года.
+
+Для удобства жителей предусмотрены стильные лобби, помещения для хранения колясок и велосипедов, современные лифты и безбарьерная среда. Для автомобилистов запланированы многоуровневые паркинги.
+
+Преимущества комплекса:
+• Рядом с национальным парком «Лосиный Остров»
+• Школа и детские сады на территории
+• Поликлиника рядом с домом
+• Благоустроенные дворы с детскими и спортивными площадками
+• Многоуровневые паркинги
+
+Расположение комплекса:
+• 6 км до МКАД
+• От 13 минут на автомобиле до метро «Щёлковская»
+• Удобный выезд на Щёлковское шоссе
+• Быстрый доступ к Москве и основным магистралям региона</description>
+    <image>https://mestozakaza.github.io/xml-feed-repo/ya-realty-feed/1/photos/13/c3a8feddc16bda30.jpg</image>
+    <image>https://mestozakaza.github.io/xml-feed-repo/ya-realty-feed/1/photos/13/6cf7296acc97523e.jpg</image>
+    <image>https://mestozakaza.github.io/xml-feed-repo/ya-realty-feed/1/photos/13/c0813c602a5b0ff1.jpg</image>
+    <image>https://mestozakaza.github.io/xml-feed-repo/ya-realty-feed/1/photos/13/b159f3dfd2740d5d.jpg</image>
+    <image>https://mestozakaza.github.io/xml-feed-repo/ya-realty-feed/1/photos/13/6ba5d7c317c24859.jpg</image>
+    <image>https://mestozakaza.github.io/xml-feed-repo/ya-realty-feed/1/photos/13/def20c9928127ae0.jpg</image>
+    <image>https://mestozakaza.github.io/xml-feed-repo/ya-realty-feed/1/photos/13/3d6d4b171e7bb446.jpg</image>
+    <image>https://mestozakaza.github.io/xml-feed-repo/ya-realty-feed/1/photos/13/b8f97ce3c98569e3.jpg</image>
+    <image>https://mestozakaza.github.io/xml-feed-repo/ya-realty-feed/1/photos/13/902785cf1cdcc049.jpg</image>
+    <image>https://mestozakaza.github.io/xml-feed-repo/ya-realty-feed/1/photos/13/b0375bd7bbaba1de.jpg</image>
+    <image>https://mestozakaza.github.io/xml-feed-repo/ya-realty-feed/1/photos/13/7a0b5431a949a61c.jpg</image>
+    <image>https://mestozakaza.github.io/xml-feed-repo/ya-realty-feed/1/photos/13/d202a3cc1b66bd78.jpg</image>
+    <image>https://mestozakaza.github.io/xml-feed-repo/ya-realty-feed/1/photos/13/aee97dbca7ada644.jpg</image>
+  </offer>
+  <offer internal-id="14">
+    <url>http://127.0.0.1:5000/object/14</url>
+    <type>продажа</type>
+    <property-type>жилая</property-type>
+    <category>квартира</category>
+    <creation-date>2026-12-06T15:08:36+03:00</creation-date>
+    <location>
+      <country>Россия</country>
+      <region>Московская область</region>
+      <locality-name>Балашиха</locality-name>
+      <address>ул. Лукино, стр. 4</address>
+      <latitude>55.835940</latitude>
+      <longitude>37.925450</longitude>
+    </location>
+    <sales-agent>
+      <phone>+79956281401</phone>
+      <category>agent</category>
+      <organization>Агент</organization>
+    </sales-agent>
+    <price>
+      <value>6959721</value>
+      <currency>RUB</currency>
+    </price>
+    <deal-status>вторичная продажа</deal-status>
+    <area>
+      <value>35.7</value>
+      <unit>кв. м</unit>
+    </area>
+    <rooms>1</rooms>
+    <floor>9</floor>
+    <floors-total>17</floors-total>
+    <building-type>монолит</building-type>
+    <ceiling-height>2.7</ceiling-height>
+    <description>Продаётся 1-комнатная квартира №371, площадью 35,74 м², на 9 этаже в ЖК «Гранель Алексеевская роща» корпус 4. Стоимость - от 6 959 721 руб. Квартира без отделки, планировка односторонняя, окна на улицу.
+
+Квартиры в ЖК комфорт-класса «Гранель Алексеевская Роща» в Балашихе от застройщика.
+
+Жилой квартал комфорт-класса «Гранель Алексеевская Роща» расположен всего в 6 км от МКАД, рядом с национальным парком «Лосиный Остров». Проект сочетает преимущества развитой городской инфраструктуры и близость к природе: лесные массивы, водоёмы и свежий воздух создают комфортную среду для жизни всей семьи.
+
+В квартале представлены современные жилые дома с выразительной архитектурой и энергоэффективными фасадами. В проекте предусмотрены разнообразные планировочные решения - от компактных студий до просторных семейных квартир с гардеробными, остеклёнными балконами и окнами на две стороны.
+
+На территории комплекса формируется полноценная инфраструктура для повседневной жизни. Для жителей предусмотрены детские сады, школа на 1230 мест, поликлиника, магазины, кафе, аптеки и пункты выдачи заказов. Всё необходимое находится рядом с домом.
+
+Особое внимание уделено благоустройству территории. Во дворах оборудованы современные детские и спортивные площадки, прогулочные аллеи и зоны отдыха. Озеленение с деревьями, кустарниками и цветниками создаёт уютную атмосферу в любое время года.
+
+Для удобства жителей предусмотрены стильные лобби, помещения для хранения колясок и велосипедов, современные лифты и безбарьерная среда. Для автомобилистов запланированы многоуровневые паркинги.
+
+Преимущества комплекса:
+• Рядом с национальным парком «Лосиный Остров»
+• Школа и детские сады на территории
+• Поликлиника рядом с домом
+• Благоустроенные дворы с детскими и спортивными площадками
+• Многоуровневые паркинги
+
+Расположение комплекса:
+• 6 км до МКАД
+• От 13 минут на автомобиле до метро «Щёлковская»
+• Удобный выезд на Щёлковское шоссе
+• Быстрый доступ к Москве и основным магистралям региона</description>
+    <image>https://mestozakaza.github.io/xml-feed-repo/ya-realty-feed/1/photos/14/a9d4fcf89ca96f76.jpg</image>
+    <image>https://mestozakaza.github.io/xml-feed-repo/ya-realty-feed/1/photos/14/44b89bae2cfb43a2.jpg</image>
+    <image>https://mestozakaza.github.io/xml-feed-repo/ya-realty-feed/1/photos/14/4d7c12c189f9ad74.jpg</image>
+    <image>https://mestozakaza.github.io/xml-feed-repo/ya-realty-feed/1/photos/14/a9718623be7c2abb.jpg</image>
+    <image>https://mestozakaza.github.io/xml-feed-repo/ya-realty-feed/1/photos/14/6ba5d7c317c24859.jpg</image>
+    <image>https://mestozakaza.github.io/xml-feed-repo/ya-realty-feed/1/photos/14/def20c9928127ae0.jpg</image>
+    <image>https://mestozakaza.github.io/xml-feed-repo/ya-realty-feed/1/photos/14/3d6d4b171e7bb446.jpg</image>
+    <image>https://mestozakaza.github.io/xml-feed-repo/ya-realty-feed/1/photos/14/b8f97ce3c98569e3.jpg</image>
+    <image>https://mestozakaza.github.io/xml-feed-repo/ya-realty-feed/1/photos/14/b4fc41aa10316a83.jpg</image>
+    <image>https://mestozakaza.github.io/xml-feed-repo/ya-realty-feed/1/photos/14/e822209cdd507dd9.jpg</image>
+    <image>https://mestozakaza.github.io/xml-feed-repo/ya-realty-feed/1/photos/14/6f7c9d042ffb48f8.jpg</image>
+    <image>https://mestozakaza.github.io/xml-feed-repo/ya-realty-feed/1/photos/14/c36430b6d5c22e82.jpg</image>
+    <image>https://mestozakaza.github.io/xml-feed-repo/ya-realty-feed/1/photos/14/8d5f4c3c1fe44e33.jpg</image>
+  </offer>
+  <offer internal-id="15">
+    <url>http://127.0.0.1:5000/object/15</url>
+    <type>продажа</type>
+    <property-type>жилая</property-type>
+    <category>квартира</category>
+    <creation-date>2026-12-06T15:08:36+03:00</creation-date>
+    <location>
+      <country>Россия</country>
+      <region>Московская область</region>
+      <locality-name>Балашиха</locality-name>
+      <address>ул. Лукино, стр. 4</address>
+      <latitude>55.835940</latitude>
+      <longitude>37.925450</longitude>
+    </location>
+    <sales-agent>
+      <phone>+79956281401</phone>
+      <category>agent</category>
+      <organization>Агент</organization>
+    </sales-agent>
+    <price>
+      <value>7281029</value>
+      <currency>RUB</currency>
+    </price>
+    <deal-status>вторичная продажа</deal-status>
+    <area>
+      <value>37.4</value>
+      <unit>кв. м</unit>
+    </area>
+    <rooms>1</rooms>
+    <floor>6</floor>
+    <floors-total>17</floors-total>
+    <building-type>монолит</building-type>
+    <ceiling-height>2.7</ceiling-height>
+    <description>Продаётся 1-комнатная квартира №323, площадью 37,39 м², на 6 этаже в ЖК «Гранель Алексеевская роща» корпус 4. Стоимость - от 7 281 029 руб. Квартира без отделки, планировка односторонняя, окна на улицу.
+
+Квартиры в ЖК комфорт-класса «Гранель Алексеевская Роща» в Балашихе от застройщика.
+
+Жилой квартал комфорт-класса «Гранель Алексеевская Роща» расположен всего в 6 км от МКАД, рядом с национальным парком «Лосиный Остров». Проект сочетает преимущества развитой городской инфраструктуры и близость к природе: лесные массивы, водоёмы и свежий воздух создают комфортную среду для жизни всей семьи.
+
+В квартале представлены современные жилые дома с выразительной архитектурой и энергоэффективными фасадами. В проекте предусмотрены разнообразные планировочные решения - от компактных студий до просторных семейных квартир с гардеробными, остеклёнными балконами и окнами на две стороны.
+
+На территории комплекса формируется полноценная инфраструктура для повседневной жизни. Для жителей предусмотрены детские сады, школа на 1230 мест, поликлиника, магазины, кафе, аптеки и пункты выдачи заказов. Всё необходимое находится рядом с домом.
+
+Особое внимание уделено благоустройству территории. Во дворах оборудованы современные детские и спортивные площадки, прогулочные аллеи и зоны отдыха. Озеленение с деревьями, кустарниками и цветниками создаёт уютную атмосферу в любое время года.
+
+Для удобства жителей предусмотрены стильные лобби, помещения для хранения колясок и велосипедов, современные лифты и безбарьерная среда. Для автомобилистов запланированы многоуровневые паркинги.
+
+Преимущества комплекса:
+• Рядом с национальным парком «Лосиный Остров»
+• Школа и детские сады на территории
+• Поликлиника рядом с домом
+• Благоустроенные дворы с детскими и спортивными площадками
+• Многоуровневые паркинги
+
+Расположение комплекса:
+• 6 км до МКАД
+• От 13 минут на автомобиле до метро «Щёлковская»
+• Удобный выезд на Щёлковское шоссе
+• Быстрый доступ к Москве и основным магистралям региона</description>
+    <image>https://mestozakaza.github.io/xml-feed-repo/ya-realty-feed/1/photos/15/a9d4fcf89ca96f76.jpg</image>
+    <image>https://mestozakaza.github.io/xml-feed-repo/ya-realty-feed/1/photos/15/6cf7296acc97523e.jpg</image>
+    <image>https://mestozakaza.github.io/xml-feed-repo/ya-realty-feed/1/photos/15/c0813c602a5b0ff1.jpg</image>
+    <image>https://mestozakaza.github.io/xml-feed-repo/ya-realty-feed/1/photos/15/a9718623be7c2abb.jpg</image>
+    <image>https://mestozakaza.github.io/xml-feed-repo/ya-realty-feed/1/photos/15/6ba5d7c317c24859.jpg</image>
+    <image>https://mestozakaza.github.io/xml-feed-repo/ya-realty-feed/1/photos/15/def20c9928127ae0.jpg</image>
+    <image>https://mestozakaza.github.io/xml-feed-repo/ya-realty-feed/1/photos/15/3d6d4b171e7bb446.jpg</image>
+    <image>https://mestozakaza.github.io/xml-feed-repo/ya-realty-feed/1/photos/15/b8f97ce3c98569e3.jpg</image>
+    <image>https://mestozakaza.github.io/xml-feed-repo/ya-realty-feed/1/photos/15/902785cf1cdcc049.jpg</image>
+    <image>https://mestozakaza.github.io/xml-feed-repo/ya-realty-feed/1/photos/15/d6729ecc8d4e7dd1.jpg</image>
+    <image>https://mestozakaza.github.io/xml-feed-repo/ya-realty-feed/1/photos/15/91d7c5f25bf1ebbe.jpg</image>
+    <image>https://mestozakaza.github.io/xml-feed-repo/ya-realty-feed/1/photos/15/594346025fdc7b01.jpg</image>
+    <image>https://mestozakaza.github.io/xml-feed-repo/ya-realty-feed/1/photos/15/aee97dbca7ada644.jpg</image>
+  </offer>
+  <offer internal-id="16">
+    <url>http://127.0.0.1:5000/object/16</url>
+    <type>продажа</type>
+    <property-type>жилая</property-type>
+    <category>квартира</category>
+    <creation-date>2026-12-06T15:08:36+03:00</creation-date>
+    <location>
+      <country>Россия</country>
+      <region>Московская область</region>
+      <locality-name>Балашиха</locality-name>
+      <address>мкр. Железнодорожный, пр-т Героев, ул. Автозаводская, стр. 606</address>
+      <latitude>55.734920</latitude>
+      <longitude>38.001920</longitude>
+    </location>
+    <sales-agent>
+      <phone>+79956281401</phone>
+      <category>agent</category>
+      <organization>Агент</organization>
+    </sales-agent>
+    <price>
+      <value>7205100</value>
+      <currency>RUB</currency>
+    </price>
+    <deal-status>вторичная продажа</deal-status>
+    <area>
+      <value>28.2</value>
+      <unit>кв. м</unit>
+    </area>
+    <living-space>
+      <value>15</value>
+      <unit>кв. м</unit>
+    </living-space>
+    <studio>true</studio>
+    <floor>4</floor>
+    <floors-total>25</floors-total>
+    <building-type>кирпично-монолитный</building-type>
+    <bathroom-unit>совмещенный</bathroom-unit>
+    <balcony>балкон</balcony>
+    <ceiling-height>2.8</ceiling-height>
+    <lift>true</lift>
+    <description>Продаётся студия 28.20 кв. м. в жилом комплексе «Героев» в Балашихе, Железнодорожный. Квартира расположена на 4 этаже 606 корпуса.
+В наличии квартиры c отделкой. Всего 40 минут до центра Москвы. При покупке квартиры в сданном доме ключи выдаются сразу!
+
+Жилой квартал «Героев» - это уютный проект для семей c детьми. В квартале созданы все условия для досуга всех возрастов: игровые и спортивные площадки, места для отдыха и прогулочные зоны.
+За 15 минут можно дойти от дома до Ольгинского лесопарка, популярного места для отдыха на свежем воздухе.
+
+На территории жилого комплекса уже открыт детский сад на 250 мест и началось строительство еще одного – для 220 малышей, а также школы для 1320 учеников.
+Рядом работают магазины, кафе, супермаркеты, пункты выдачи.
+
+Преимущества:
+
+• В уютных светлых квартирах с просторными кухнями-гостиными удобно встречать гостей и проводить время наедине друг с другом.
+
+• Благодаря увеличенному остеклению в комнатах много света.
+
+• Квартиры продаются с отделкой, можно заселяться сразу после получения ключей.</description>
+    <image>https://mestozakaza.github.io/xml-feed-repo/ya-realty-feed/1/photos/16/7f071a9f1b7288c4.jpg</image>
+    <image>https://mestozakaza.github.io/xml-feed-repo/ya-realty-feed/1/photos/16/c17b633e6c5f7a52.jpg</image>
+    <image>https://mestozakaza.github.io/xml-feed-repo/ya-realty-feed/1/photos/16/8d198f755b87dd59.jpg</image>
+    <image>https://mestozakaza.github.io/xml-feed-repo/ya-realty-feed/1/photos/16/51081599d23cda7b.jpg</image>
+    <image>https://mestozakaza.github.io/xml-feed-repo/ya-realty-feed/1/photos/16/ea4371ac6723981b.jpg</image>
+    <image>https://mestozakaza.github.io/xml-feed-repo/ya-realty-feed/1/photos/16/d5015083235e6969.jpg</image>
+    <image>https://mestozakaza.github.io/xml-feed-repo/ya-realty-feed/1/photos/16/86bc4fb6d6f8101f.jpg</image>
+    <image>https://mestozakaza.github.io/xml-feed-repo/ya-realty-feed/1/photos/16/7f2b4dcba6efde9c.jpg</image>
+  </offer>
+  <offer internal-id="17">
+    <url>http://127.0.0.1:5000/object/17</url>
+    <type>продажа</type>
+    <property-type>жилая</property-type>
+    <category>квартира</category>
+    <creation-date>2026-12-06T15:08:36+03:00</creation-date>
+    <location>
+      <country>Россия</country>
+      <region>Московская область</region>
+      <locality-name>Балашиха</locality-name>
+      <address>мкр. Железнодорожный, пр-т Героев, ул. Автозаводская, стр. 606</address>
+      <latitude>55.734920</latitude>
+      <longitude>38.001920</longitude>
+    </location>
+    <sales-agent>
+      <phone>+79956281401</phone>
+      <category>agent</category>
+      <organization>Агент</organization>
+    </sales-agent>
+    <price>
+      <value>7798900</value>
+      <currency>RUB</currency>
+    </price>
+    <deal-status>вторичная продажа</deal-status>
+    <area>
+      <value>33.4</value>
+      <unit>кв. м</unit>
+    </area>
+    <living-space>
+      <value>11.3</value>
+      <unit>кв. м</unit>
+    </living-space>
+    <kitchen-space>
+      <value>13.6</value>
+      <unit>кв. м</unit>
+    </kitchen-space>
+    <rooms>2</rooms>
+    <floor>5</floor>
+    <floors-total>25</floors-total>
+    <building-type>кирпично-монолитный</building-type>
+    <bathroom-unit>совмещенный</bathroom-unit>
+    <balcony>балкон</balcony>
+    <ceiling-height>2.8</ceiling-height>
+    <lift>true</lift>
+    <description>Продаётся 2-комнатная квартира в формате евро 33.40 кв. м. в жилом комплексе «Героев» в Балашихе, Железнодорожный. Квартира расположена на 5 этаже 606 корпуса.
+B наличии квартиры с отделкой. Всего 40 минут до центра Москвы. При покупке квартиры в сданном доме ключи выдаются сразу!
+
+Жилой квартал «Героев» - это уютный проект для семей с детьми. В квартале созданы все условия для досуга всех возрастов: игровые и спортивные площадки, места для отдыха и прогулочные зоны.
+За 15 минут можно дойти от дома до Ольгинского лесопарка, популярного места для отдыха на свежем воздухе.
+
+На территории жилого комплекса уже открыт детский сад на 250 мест и началось строительство еще одного – для 220 малышей, а также школы для 1320 учеников.
+Рядом работают магазины, кафе, супермаркеты, пункты выдачи.
+
+Преимущества:
+
+• В уютных светлых квартирах с просторными кухнями-гостиными удобно встречать гостей и проводить время наедине друг с другом.
+
+• Благодаря увеличенному остеклению в комнатах много света.
+
+• Квартиры продаются с отделкой, можно заселяться сразу после получения ключей.</description>
+    <image>https://mestozakaza.github.io/xml-feed-repo/ya-realty-feed/1/photos/17/7f071a9f1b7288c4.jpg</image>
+    <image>https://mestozakaza.github.io/xml-feed-repo/ya-realty-feed/1/photos/17/c17b633e6c5f7a52.jpg</image>
+    <image>https://mestozakaza.github.io/xml-feed-repo/ya-realty-feed/1/photos/17/8d198f755b87dd59.jpg</image>
+    <image>https://mestozakaza.github.io/xml-feed-repo/ya-realty-feed/1/photos/17/51081599d23cda7b.jpg</image>
+    <image>https://mestozakaza.github.io/xml-feed-repo/ya-realty-feed/1/photos/17/ea4371ac6723981b.jpg</image>
+    <image>https://mestozakaza.github.io/xml-feed-repo/ya-realty-feed/1/photos/17/7bdf444622cf5f76.jpg</image>
+    <image>https://mestozakaza.github.io/xml-feed-repo/ya-realty-feed/1/photos/17/40a0e7b9936e8291.jpg</image>
+    <image>https://mestozakaza.github.io/xml-feed-repo/ya-realty-feed/1/photos/17/6accc339051e8f15.jpg</image>
+  </offer>
+  <offer internal-id="18">
+    <url>http://127.0.0.1:5000/object/18</url>
+    <type>продажа</type>
+    <property-type>жилая</property-type>
+    <category>квартира</category>
+    <creation-date>2026-12-06T15:08:36+03:00</creation-date>
+    <location>
+      <country>Россия</country>
+      <region>Московская область</region>
+      <locality-name>Балашиха</locality-name>
+      <address>мкр. Железнодорожный, пр-т Героев, ул. Автозаводская, стр. 606</address>
+      <latitude>55.734920</latitude>
+      <longitude>38.001920</longitude>
+    </location>
+    <sales-agent>
+      <phone>+79956281401</phone>
+      <category>agent</category>
+      <organization>Агент</organization>
+    </sales-agent>
+    <price>
+      <value>10123200</value>
+      <currency>RUB</currency>
+    </price>
+    <deal-status>вторичная продажа</deal-status>
+    <area>
+      <value>45.6</value>
+      <unit>кв. м</unit>
+    </area>
+    <living-space>
+      <value>20.1</value>
+      <unit>кв. м</unit>
+    </living-space>
+    <kitchen-space>
+      <value>14.5</value>
+      <unit>кв. м</unit>
+    </kitchen-space>
+    <rooms>3</rooms>
+    <floor>4</floor>
+    <floors-total>25</floors-total>
+    <building-type>кирпично-монолитный</building-type>
+    <balcony>балкон</balcony>
+    <ceiling-height>2.8</ceiling-height>
+    <lift>true</lift>
+    <description>Продаётся 3-комнатная квартира в формате евро 45.60 кв. м. в жилом комплексе «Героев» в Балашихе, Железнодорожный. Квартира расположена на 4 этаже 606 корпуса.
+B наличии квартиры с отделкой. Всего 40 минут до центра Москвы. При покупке квартиры в сданном доме ключи выдаются сразу!
+
+Жилой квартал «Героев» - это уютный проект для семей с детьми. В квартале созданы все условия для досуга всех возрастов: игровые и спортивные площадки, места для отдыха и прогулочные зоны.
+За 15 минут можно дойти от дома до Ольгинского лесопарка, популярного места для отдыха на свежем воздухе.
+
+На территории жилого комплекса уже открыт детский сад на 250 мест и началось строительство еще одного – для 220 малышей, а также школы для 1320 учеников.
+Рядом работают магазины, кафе, супермаркеты, пункты выдачи.
+
+Преимущества:
+
+• В уютных светлых квартирах с просторными кухнями-гостиными удобно встречать гостей и проводить время наедине друг с другом.
+
+• Благодаря увеличенному остеклению в комнатах много света.
+
+• Квартиры продаются с отделкой, можно заселяться сразу после получения ключей.</description>
+    <image>https://mestozakaza.github.io/xml-feed-repo/ya-realty-feed/1/photos/18/56fa7cac823c4981.jpg</image>
+    <image>https://mestozakaza.github.io/xml-feed-repo/ya-realty-feed/1/photos/18/c17b633e6c5f7a52.jpg</image>
+    <image>https://mestozakaza.github.io/xml-feed-repo/ya-realty-feed/1/photos/18/b4b806565399281e.jpg</image>
+    <image>https://mestozakaza.github.io/xml-feed-repo/ya-realty-feed/1/photos/18/51081599d23cda7b.jpg</image>
+    <image>https://mestozakaza.github.io/xml-feed-repo/ya-realty-feed/1/photos/18/ea4371ac6723981b.jpg</image>
+    <image>https://mestozakaza.github.io/xml-feed-repo/ya-realty-feed/1/photos/18/d5015083235e6969.jpg</image>
+    <image>https://mestozakaza.github.io/xml-feed-repo/ya-realty-feed/1/photos/18/6d41a65738d81902.jpg</image>
+    <image>https://mestozakaza.github.io/xml-feed-repo/ya-realty-feed/1/photos/18/81412d0cf2bd64f0.jpg</image>
+  </offer>
+</realty-feed>
