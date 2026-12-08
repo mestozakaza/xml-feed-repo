@@ -1,12 +1,12 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <realty-feed xmlns="http://webmaster.yandex.ru/schemas/feed/realty/2010-06">
-  <generation-date>2026-12-06T15:08:36+03:00</generation-date>
+  <generation-date>2026-12-08T19:36:52+03:00</generation-date>
   <offer internal-id="1">
     <url>http://127.0.0.1:5000/object/1</url>
     <type>продажа</type>
     <property-type>жилая</property-type>
     <category>квартира</category>
-    <creation-date>2026-12-06T15:08:36+03:00</creation-date>
+    <creation-date>2026-12-08T19:36:52+03:00</creation-date>
     <location>
       <country>Россия</country>
       <region>Московская область</region>
@@ -86,7 +86,7 @@
     <type>продажа</type>
     <property-type>жилая</property-type>
     <category>квартира</category>
-    <creation-date>2026-12-06T15:08:36+03:00</creation-date>
+    <creation-date>2026-12-08T19:36:52+03:00</creation-date>
     <location>
       <country>Россия</country>
       <region>Московская область</region>
@@ -166,7 +166,7 @@
     <type>продажа</type>
     <property-type>жилая</property-type>
     <category>квартира</category>
-    <creation-date>2026-12-06T15:08:36+03:00</creation-date>
+    <creation-date>2026-12-08T19:36:52+03:00</creation-date>
     <location>
       <country>Россия</country>
       <region>Московская область</region>
@@ -246,7 +246,7 @@
     <type>продажа</type>
     <property-type>жилая</property-type>
     <category>квартира</category>
-    <creation-date>2026-12-06T15:08:36+03:00</creation-date>
+    <creation-date>2026-12-08T19:36:52+03:00</creation-date>
     <location>
       <country>Россия</country>
       <region>Московская область</region>
@@ -326,7 +326,7 @@
     <type>продажа</type>
     <property-type>жилая</property-type>
     <category>квартира</category>
-    <creation-date>2026-12-06T15:08:36+03:00</creation-date>
+    <creation-date>2026-12-08T19:36:52+03:00</creation-date>
     <location>
       <country>Россия</country>
       <region>Московская область</region>
@@ -406,7 +406,7 @@
     <type>продажа</type>
     <property-type>жилая</property-type>
     <category>квартира</category>
-    <creation-date>2026-12-06T15:08:36+03:00</creation-date>
+    <creation-date>2026-12-08T19:36:52+03:00</creation-date>
     <location>
       <country>Россия</country>
       <region>Московская область</region>
@@ -486,7 +486,7 @@
     <type>продажа</type>
     <property-type>жилая</property-type>
     <category>квартира</category>
-    <creation-date>2026-12-06T15:08:36+03:00</creation-date>
+    <creation-date>2026-12-08T19:36:52+03:00</creation-date>
     <location>
       <country>Россия</country>
       <region>Московская область</region>
@@ -566,7 +566,7 @@
     <type>продажа</type>
     <property-type>жилая</property-type>
     <category>квартира</category>
-    <creation-date>2026-12-06T15:08:36+03:00</creation-date>
+    <creation-date>2026-12-08T19:36:52+03:00</creation-date>
     <location>
       <country>Россия</country>
       <region>Московская область</region>
@@ -646,7 +646,7 @@
     <type>продажа</type>
     <property-type>жилая</property-type>
     <category>квартира</category>
-    <creation-date>2026-12-06T15:08:36+03:00</creation-date>
+    <creation-date>2026-12-08T19:36:52+03:00</creation-date>
     <location>
       <country>Россия</country>
       <region>Московская область</region>
@@ -726,7 +726,7 @@
     <type>продажа</type>
     <property-type>жилая</property-type>
     <category>квартира</category>
-    <creation-date>2026-12-06T15:08:36+03:00</creation-date>
+    <creation-date>2026-12-08T19:36:52+03:00</creation-date>
     <location>
       <country>Россия</country>
       <region>Московская область</region>
@@ -805,7 +805,7 @@
     <type>продажа</type>
     <property-type>жилая</property-type>
     <category>квартира</category>
-    <creation-date>2026-12-06T15:08:36+03:00</creation-date>
+    <creation-date>2026-12-08T19:36:52+03:00</creation-date>
     <location>
       <country>Россия</country>
       <region>Московская область</region>
@@ -884,7 +884,7 @@
     <type>продажа</type>
     <property-type>жилая</property-type>
     <category>квартира</category>
-    <creation-date>2026-12-06T15:08:36+03:00</creation-date>
+    <creation-date>2026-12-08T19:36:52+03:00</creation-date>
     <location>
       <country>Россия</country>
       <region>Московская область</region>
@@ -963,7 +963,7 @@
     <type>продажа</type>
     <property-type>жилая</property-type>
     <category>квартира</category>
-    <creation-date>2026-12-06T15:08:36+03:00</creation-date>
+    <creation-date>2026-12-08T19:36:52+03:00</creation-date>
     <location>
       <country>Россия</country>
       <region>Московская область</region>
@@ -1036,7 +1036,7 @@
     <type>продажа</type>
     <property-type>жилая</property-type>
     <category>квартира</category>
-    <creation-date>2026-12-06T15:08:36+03:00</creation-date>
+    <creation-date>2026-12-08T19:36:52+03:00</creation-date>
     <location>
       <country>Россия</country>
       <region>Московская область</region>
@@ -1109,7 +1109,7 @@
     <type>продажа</type>
     <property-type>жилая</property-type>
     <category>квартира</category>
-    <creation-date>2026-12-06T15:08:36+03:00</creation-date>
+    <creation-date>2026-12-08T19:36:52+03:00</creation-date>
     <location>
       <country>Россия</country>
       <region>Московская область</region>
@@ -1182,7 +1182,7 @@
     <type>продажа</type>
     <property-type>жилая</property-type>
     <category>квартира</category>
-    <creation-date>2026-12-06T15:08:36+03:00</creation-date>
+    <creation-date>2026-12-08T19:36:52+03:00</creation-date>
     <location>
       <country>Россия</country>
       <region>Московская область</region>
@@ -1247,7 +1247,7 @@
     <type>продажа</type>
     <property-type>жилая</property-type>
     <category>квартира</category>
-    <creation-date>2026-12-06T15:08:36+03:00</creation-date>
+    <creation-date>2026-12-08T19:36:52+03:00</creation-date>
     <location>
       <country>Россия</country>
       <region>Московская область</region>
@@ -1316,7 +1316,7 @@ B наличии квартиры с отделкой. Всего 40 минут 
     <type>продажа</type>
     <property-type>жилая</property-type>
     <category>квартира</category>
-    <creation-date>2026-12-06T15:08:36+03:00</creation-date>
+    <creation-date>2026-12-08T19:36:52+03:00</creation-date>
     <location>
       <country>Россия</country>
       <region>Московская область</region>
@@ -1376,7 +1376,6 @@ B наличии квартиры с отделкой. Всего 40 минут 
     <image>https://mestozakaza.github.io/xml-feed-repo/ya-realty-feed/1/photos/18/51081599d23cda7b.jpg</image>
     <image>https://mestozakaza.github.io/xml-feed-repo/ya-realty-feed/1/photos/18/ea4371ac6723981b.jpg</image>
     <image>https://mestozakaza.github.io/xml-feed-repo/ya-realty-feed/1/photos/18/d5015083235e6969.jpg</image>
-    <image>https://mestozakaza.github.io/xml-feed-repo/ya-realty-feed/1/photos/18/6d41a65738d81902.jpg</image>
     <image>https://mestozakaza.github.io/xml-feed-repo/ya-realty-feed/1/photos/18/81412d0cf2bd64f0.jpg</image>
   </offer>
 </realty-feed>
